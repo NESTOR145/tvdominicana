@@ -1054,6 +1054,13 @@
     "country": "DO"
   },
   {
+    "name": "Marla Vision (576p) [Not 24/7]",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "MarlaVision.do@SD"
+  },
+  {
     "name": "MEGA CINE TV",
     "logo": "https://i.postimg.cc/PfCwk3Gd/MEGA-CINE-TV.png",
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
@@ -9818,7 +9825,7 @@
   {
     "name": "+tdp",
     "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
-    "url": "https://ztnr.rtve.es/ztnr/6712426.m3u8",
+    "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
     "group-title": "GENERAL"
   },
   {
@@ -11534,9 +11541,9 @@
   {
     "name": "Galavision West (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png",
-    "url": "http://200.115.120.1:8000/play/ca128/index.m3u8",
+    "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Galavision.us@West"
+    "tvg-id": "Galavision.us@WestHD"
   },
   {
     "name": "Galicia TV America (480p)",
