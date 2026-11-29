@@ -934,14 +934,6 @@
     "country": "DO"
   },
   {
-    "name": "LA VOZ SIN SENSURA TV",
-    "logo": "https://i.postimg.cc/pXm3qHrm/LA-VOZ-SIN-SENSURA-TV.jpg",
-    "url": "https://cdnfox.hostlagarto.com/lavozsincensuratv/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "lavozsinsensuratv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "LAGUNA TV",
     "logo": "https://i.postimg.cc/W3n4kD4C/LAGUNA-TV.jpg",
     "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
@@ -1759,14 +1751,6 @@
     "url": "https://edge.essastream.com/televisiondeleste/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "televisiondeleste.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "TENARENSES TV",
-    "logo": "https://i.postimg.cc/26Mpqw9p/TENARENSES-TV.jpg",
-    "url": "https://edge.essastream.com/tenarensestvrd/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "tenarensestv.do@SD",
     "country": "DO"
   },
   {
@@ -8927,13 +8911,6 @@
     "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "MasTalk.ve@SD"
-  },
-  {
-    "name": "Maxima TV",
-    "logo": "https://i.imgur.com/HMZRVL5.jpeg",
-    "url": "https://maximatv.net/hls/stream.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "MaximaTV.ve@SD"
   },
   {
     "name": "Maxivision TV (720p)",
