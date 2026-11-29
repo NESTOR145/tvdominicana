@@ -3328,6 +3328,13 @@
     "tvg-id": "Boomerang.us@SD"
   },
   {
+    "name": "Canal Infantil (1080p)",
+    "logo": "https://i.imgur.com/WGk7MJ3.png",
+    "url": "http://179.1.196.222:9000/play/a02y/index.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "CanalInfantil.us@SD"
+  },
+  {
     "name": "CARTOON CLASSICS",
     "logo": "https://i.postimg.cc/yNQtyQnr/RETRO-CARTOONS.png",
     "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8",
@@ -13509,6 +13516,13 @@
     "url": "https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVLatina.bo@SD"
+  },
+  {
+    "name": "TV Legislativa (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/3Y6Lp5l.png",
+    "url": "https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVLegislativa.ec@SD"
   },
   {
     "name": "TV Lobo (720p)",
