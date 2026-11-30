@@ -76,9 +76,9 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://hls.tvabierta.net/hls/011.m3u8",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "telesistema11.do@SD",
+    "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
   },
   {
@@ -808,9 +808,9 @@
   {
     "name": "Global TV (Dominican Republic) (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/1rQaROm.png",
-    "url": "https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8",
+    "url": "http://190.93.224.42/GLOBAL/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "GlobalTV.do@SD",
+    "tvg-id": "GlobalTV.pe@SD",
     "country": "DO"
   },
   {
@@ -4928,6 +4928,46 @@
     "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "ESPN2LatinAmerica.us@Colombia"
+  },
+  {
+    "name": "ESPN 3 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+    "group-title": "DEPORTES",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "ESPN3LatinAmerica.us@South"
+  },
+  {
+    "name": "ESPN 4 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+    "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+    "group-title": "DEPORTES",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "ESPN4LatinAmerica.us@South"
+  },
+  {
+    "name": "ESPN 6 Latin America (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
+    "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+    "group-title": "DEPORTES",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "ESPN6LatinAmerica.us@SD"
+  },
+  {
+    "name": "ESPN Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+    "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
+    "group-title": "DEPORTES",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "ESPNLatinAmerica.us@South"
   },
   {
     "name": "ESPN Latin America Colombia (1080p)",
@@ -9214,6 +9254,13 @@
     "tvg-id": "PowerMaxRadioTV.ar@SD"
   },
   {
+    "name": "Primired (1080p) [Not 24/7]",
+    "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "Primired.ar@HD"
+  },
+  {
     "name": "PROMAR TV",
     "logo": "https://i.postimg.cc/K8WCkVWJ/PROMAR-TV.jpg",
     "url": "https://vcp.myplaytv.com/promar/promar/chunklist_w1618523790.m3u8",
@@ -9464,6 +9511,13 @@
     "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "thematv"
+  },
+  {
+    "name": "TLC Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TLCLatinAmerica.us@Panregional"
   },
   {
     "name": "TMA",
