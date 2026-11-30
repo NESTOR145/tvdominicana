@@ -4317,11 +4317,11 @@
     "tvg-id": "MilenioTelevision.mx@SD"
   },
   {
-    "name": "Mirame TV (1080p)",
+    "name": "MIRA NOTICIAS TV",
     "logo": "https://i.imgur.com/LK4pLgT.png",
     "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1",
     "group-title": "NOTICIAS",
-    "tvg-id": "MirameTV.es@SD"
+    "tvg-id": "MiraTV.es@SD"
   },
   {
     "name": "Momento24",
