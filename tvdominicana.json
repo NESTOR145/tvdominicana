@@ -1654,14 +1654,6 @@
     "country": "DO"
   },
   {
-    "name": "TELENORD-CANAL 12",
-    "logo": "https://i.postimg.cc/MpwgyVZj/TELENORD-CANAL-12.png",
-    "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "telenordcanal12.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "TELENORD-CANAL 8",
     "logo": "https://i.postimg.cc/FzYCg7mJ/TELENORD.jpg",
     "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8",
@@ -2119,13 +2111,6 @@
     "tvg-id": "AXNLatinAmerica.us@South"
   },
   {
-    "name": "Az Cinema (1080p)",
-    "logo": "https://i.imgur.com/B5UN7C8.png",
-    "url": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "AzCinema.mx@SD"
-  },
-  {
     "name": "Az Corazon (720p)",
     "logo": "https://i.imgur.com/KIpSdQC.png",
     "url": "http://200.115.120.1:8000/play/ca020/index.m3u8",
@@ -2390,13 +2375,6 @@
     "url": "http://45.186.254.75:8000/play/a07j/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "FMHMovies.us@SD"
-  },
-  {
-    "name": "GARAVITO TV",
-    "logo": "https://i.postimg.cc/3xhCFB6f/GARAVITO-TV.png",
-    "url": "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "garavitotv"
   },
   {
     "name": "Golden Plus (1080p)",
@@ -5529,13 +5507,6 @@
     "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
-  },
-  {
-    "name": "Farra Play (576p)",
-    "logo": "https://i.imgur.com/bXWzstH.png",
-    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FarraPlay.py@SD"
   },
   {
     "name": "Fiesta TV",
@@ -8986,13 +8957,6 @@
     "url": "https://www.milenial.news/salida/milenial.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "milenial"
-  },
-  {
-    "name": "MULTIVISION",
-    "logo": "https://i.postimg.cc/C5G7kFwG/MULTIVISION.png",
-    "url": "https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "multivision"
   },
   {
     "name": "MyZen TV (720p)",
@@ -12562,13 +12526,6 @@
     "url": "https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RealTelevision.pe@SD"
-  },
-  {
-    "name": "Red America TV (1080p)",
-    "logo": "https://i.imgur.com/qYNmeDe.png",
-    "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RedAmericaTV.bo@SD"
   },
   {
     "name": "Red Digital (1080p) [Not 24/7]",
