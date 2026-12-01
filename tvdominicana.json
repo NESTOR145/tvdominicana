@@ -5544,13 +5544,6 @@
     "tvg-id": "fmtv"
   },
   {
-    "name": "Galactica TV",
-    "logo": "https://i.imgur.com/byL1zCV.jpeg",
-    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "GalacticaTV.pe@SD"
-  },
-  {
     "name": "Genial TV (720p)",
     "logo": "https://i.imgur.com/uBC8e96.png",
     "url": "https://v1.tustreaming.cl/genialtv/index.m3u8",
@@ -8001,13 +7994,6 @@
     "tvg-id": "calderav"
   },
   {
-    "name": "CANAL 10 DURANGO",
-    "logo": "https://i.postimg.cc/QCBKqWt5/CANAL-10-DURANGO.jpg",
-    "url": "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "canal10durangr"
-  },
-  {
     "name": "CANAL 11-MEXICO",
     "logo": "https://i.postimg.cc/MH4NFvGM/CANAL-11-MEXICO.jpg",
     "url": "http://179.60.224.196:8000/play/a0dv/index.m3u8",
@@ -9443,13 +9429,6 @@
     "url": "https://video.telesafor.com/hls/video.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "telesafor"
-  },
-  {
-    "name": "Tele UV [Not 24/7]",
-    "logo": "https://i.imgur.com/8MdUH69.jpeg",
-    "url": "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "TeleUV.mx@SD"
   },
   {
     "name": "TELECOLOR HD",
@@ -12314,13 +12293,6 @@
     "tvg-id": "QollasuyoTV.pe@SD"
   },
   {
-    "name": "RA Television (720p)",
-    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RATelevision.bo@SD"
-  },
-  {
     "name": "Radio America TV (720p)",
     "logo": "https://i.imgur.com/8DXWU8z.png",
     "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
@@ -12913,13 +12885,6 @@
     "url": "http://45.171.64.30:6060/play/a04n/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Space.ar@Panregional"
-  },
-  {
-    "name": "SPC Canal 15 (1080p)",
-    "logo": "https://i.imgur.com/8GzjELt.jpeg",
-    "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "SPCCanal15.bo@SD"
   },
   {
     "name": "Squirrel2",
