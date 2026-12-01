@@ -76,7 +76,7 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://hls.tvabierta.net/hls/011.m3u8",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
@@ -636,9 +636,9 @@
   {
     "name": "DELTA TV",
     "logo": "https://i.postimg.cc/Pq3N06xb/DELTA-TV.png",
-    "url": "https://fox.hostlagarto.com:8081/deltatv50/index.m3u8",
+    "url": "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "deltatv.do@SD",
+    "tvg-id": "DeltaTV.pe@SD",
     "country": "DO"
   },
   {
@@ -3900,6 +3900,13 @@
     "tvg-id": "tigueritos"
   },
   {
+    "name": "TL+ (1080p)",
+    "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "TLPlus.sv@HD"
+  },
+  {
     "name": "Tooncast (1080p)",
     "logo": "https://i.imgur.com/3yXRbQy.png",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
@@ -6659,7 +6666,7 @@
   {
     "name": "WOX TV (1080p)",
     "logo": "https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png",
-    "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+    "url": "https://www.woxtv.net/senal/woxtv.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "WOXTV.us@SD"
   },
@@ -7872,11 +7879,21 @@
     "tvg-id": "alcancetv"
   },
   {
+    "name": "Alt Media TV",
+    "logo": "https://i.imgur.com/YkOgWMc.png",
+    "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AltMediaTV.py@SD"
+  },
+  {
     "name": "AMERICA TV",
     "logo": "https://i.postimg.cc/rsQ6XvVZ/AMERICA-TV.png",
-    "url": "https://live.gideo.video/americateve2/master.m3u8",
+    "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "americatv"
+    "tvg-id": "AmericaTV.ar@SD",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
+    }
   },
   {
     "name": "AMITEL TV",
@@ -14038,6 +14055,13 @@
     "url": "https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "WeatherSpy.mx@SD"
+  },
+  {
+    "name": "wedotv Amor (1080p)",
+    "logo": "https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",
+    "url": "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "wedotvAmor.ch@INT"
   },
   {
     "name": "Willax TV (1080p)",
