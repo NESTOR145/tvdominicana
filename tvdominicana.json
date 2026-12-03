@@ -76,7 +76,7 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
+    "url": "https://ca.tvabierta.net/native/f87298e2-cdb0-4867-ba2e-54dd6c0d70c1_output_0.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
@@ -92,7 +92,7 @@
   {
     "name": "COLOR VISION 9",
     "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
-    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
+    "url": "https://hls.tvabierta.net/hls/009.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "ColorVision.do@SD",
     "country": "DO"
