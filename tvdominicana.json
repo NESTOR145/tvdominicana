@@ -666,14 +666,6 @@
     "country": "DO"
   },
   {
-    "name": "Ecos Canal 57 (1080p) [Not 24/7]",
-    "logo": "https://imgur.com/ccFwraQ.png",
-    "url": "https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "EcosCanal57.do@HD",
-    "country": "DO"
-  },
-  {
     "name": "EL PUERTO TV",
     "logo": "https://i.postimg.cc/fybfmTrz/EL-PUERTO-TV.png",
     "url": "https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8",
@@ -1358,14 +1350,6 @@
     "country": "DO"
   },
   {
-    "name": "RNN DOS (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/12Z9qPw.png",
-    "url": "https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "RNN.do@DOS",
-    "country": "DO"
-  },
-  {
     "name": "ROMANA TV 42",
     "logo": "https://i.postimg.cc/1z5c8NVM/ROMANA-TV-42.png",
     "url": "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8",
@@ -1766,7 +1750,8 @@
     "logo": "https://i.postimg.cc/26Mpqw9p/TENARENSES-TV.jpg",
     "url": "https://edge.essastream.com/tenarensestvrd/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "tenarensestv.do@SD"
+    "tvg-id": "tenarensestv.do@SD",
+    "country": "DO"
   },
   {
     "name": "TN1 CANAL 51",
@@ -4516,13 +4501,6 @@
     "url": "https://ztnr.rtve.es/ztnr/6982891.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "RNE.TV"
-  },
-  {
-    "name": "Radio Uno Tacna (720p)",
-    "logo": "https://i.imgur.com/PswowQP.png",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "RadioUnoTacna.pe@SD"
   },
   {
     "name": "RCV TV (712p)",
@@ -8869,13 +8847,6 @@
     "tvg-id": "KNino.us@SD"
   },
   {
-    "name": "Kora TV",
-    "logo": "https://i.imgur.com/ahBYv4x.png",
-    "url": "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "KoraTV.pe@SD"
-  },
-  {
     "name": "KRGV-TV 5.2 (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/kTh2jgF.png",
     "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8",
@@ -9385,13 +9356,6 @@
     "url": "https://eu1.servers10.com:8081/8116/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "RadioCarnavalTV.es@SD"
-  },
-  {
-    "name": "Radio Omega TV (720p) [Not 24/7]",
-    "logo": "https://i.ibb.co/nfJhQMx/Bj7qf5-Tb-Z9.jpg",
-    "url": "https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "RadioOmegaTV.hn@SD"
   },
   {
     "name": "Radio Yguazu TV (480p)",
