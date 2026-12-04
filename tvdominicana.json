@@ -59,7 +59,7 @@
   {
     "name": "ANTENA 7",
     "logo": "https://i.postimg.cc/pXjLGr1x/ANTENA-LATINA.png",
-    "url": "https://hls.tvabierta.net/hls/007.m3u8",
+    "url": "https://d1jagpxpm5efql.cloudfront.net/0_3/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "antena7.do@SD",
     "country": "DO",
@@ -68,7 +68,7 @@
   {
     "name": "ANTENA 21",
     "logo": "https://i.postimg.cc/Gm55SV69/ANTENA-21.jpg",
-    "url": "https://hls.tvabierta.net/hls/021.m3u8",
+    "url": "https://d1a97zgqlgov4d.cloudfront.net/2_3/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "antena21.do@SD",
     "country": "DO"
