@@ -2385,6 +2385,13 @@
     "tvg-id": "FMHMovies.us@SD"
   },
   {
+    "name": "GARAVITO TV",
+    "logo": "https://i.postimg.cc/3xhCFB6f/GARAVITO-TV.png",
+    "url": "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "garavitotv"
+  },
+  {
     "name": "Golden Plus (1080p)",
     "logo": "https://i.imgur.com/OOEkyM2.png",
     "url": "http://45.5.118.152:8000/play/a03p/index.m3u8",
@@ -4510,6 +4517,13 @@
     "tvg-id": "RNE.TV"
   },
   {
+    "name": "Radio Uno Tacna (720p)",
+    "logo": "https://i.imgur.com/PswowQP.png",
+    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "RadioUnoTacna.pe@SD"
+  },
+  {
     "name": "RCV TV (712p)",
     "logo": "https://i.imgur.com/0TEeEFG.jpg",
     "url": "https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8",
@@ -5585,6 +5599,13 @@
     "url": "https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
+  },
+  {
+    "name": "Farra Play (576p)",
+    "logo": "https://i.imgur.com/bXWzstH.png",
+    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "FarraPlay.py@SD"
   },
   {
     "name": "Fiesta TV",
@@ -7789,6 +7810,13 @@
     "tvg-id": "TVUniversalUruguay.uy@SD"
   },
   {
+    "name": "TVGracia",
+    "logo": "https://i.imgur.com/tMl4ISO.png",
+    "url": "https://vs20.live.opencaster.com/diego_57244803/index.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "TVGracia.co@SD"
+  },
+  {
     "name": "UAA TV (1080p)",
     "logo": "https://i.imgur.com/brCSiGh.png",
     "url": "https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8",
@@ -8882,6 +8910,13 @@
     "tvg-id": "KNino.us@SD"
   },
   {
+    "name": "Kora TV",
+    "logo": "https://i.imgur.com/ahBYv4x.png",
+    "url": "https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "KoraTV.pe@SD"
+  },
+  {
     "name": "KRGV-TV 5.2 (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/kTh2jgF.png",
     "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8",
@@ -9391,6 +9426,13 @@
     "url": "https://eu1.servers10.com:8081/8116/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "RadioCarnavalTV.es@SD"
+  },
+  {
+    "name": "Radio Omega TV (720p) [Not 24/7]",
+    "logo": "https://i.ibb.co/nfJhQMx/Bj7qf5-Tb-Z9.jpg",
+    "url": "https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "RadioOmegaTV.hn@SD"
   },
   {
     "name": "Radio Yguazu TV (480p)",
@@ -10428,6 +10470,13 @@
     "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Cadena103TV.ar@SD"
+  },
+  {
+    "name": "California Medios TV (720p)",
+    "logo": "https://i.imgur.com/IDvpRNI.png",
+    "url": "https://s5.mexside.net:1936/medios/medios/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CaliforniaMediosTV.mx@SD"
   },
   {
     "name": "CaliTV (1080p)",
@@ -12496,6 +12545,13 @@
     "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "QollasuyoTV.pe@SD"
+  },
+  {
+    "name": "RA Television (720p)",
+    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RATelevision.bo@SD"
   },
   {
     "name": "Radio America TV (720p)",
