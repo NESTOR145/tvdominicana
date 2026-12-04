@@ -76,7 +76,7 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://ca.tvabierta.net/native/f87298e2-cdb0-4867-ba2e-54dd6c0d70c1_output_0.m3u8",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
@@ -92,7 +92,7 @@
   {
     "name": "COLOR VISION 9",
     "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
-    "url": "https://hls.tvabierta.net/hls/009.m3u8",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "ColorVision.do@SD",
     "country": "DO"
@@ -1616,9 +1616,9 @@
   {
     "name": "Telemax (Dominican Republic) (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/QvKmjvV.png",
-    "url": "https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8",
+    "url": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telemax.do@SD",
+    "tvg-id": "Telemax.ar@SD",
     "country": "DO"
   },
   {
@@ -3157,6 +3157,13 @@
     "url": "http://38.134.250.110:8000/play/a029/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "WarnerChannel.us@Colombia"
+  },
+  {
+    "name": "Warner Channel Mexico (1080p) [Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
+    "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "WarnerChannel.us@Mexico"
   },
   {
     "name": "Warner Channel South",
@@ -5059,7 +5066,7 @@
   {
     "name": "FOX",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-    "url": "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "FOX.mx@HD"
   },
@@ -5069,6 +5076,27 @@
     "url": "http://181.78.106.127:5000/play/a009/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "FOXCentral.mx@CostaRica"
+  },
+  {
+    "name": "FOX Central ElSalvador (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://186.33.57.100:8000/play/a2po/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "FOXCentral.mx@ElSalvador"
+  },
+  {
+    "name": "FOX Central Guatemala (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://186.33.57.100:8000/play/a2on/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "FOXCentral.mx@Guatemala"
+  },
+  {
+    "name": "FOX Central Nicaragua (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "FOXCentral.mx@Nicaragua"
   },
   {
     "name": "Fox Deportes (720p)",
@@ -5432,6 +5460,13 @@
     "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "cadenaelite"
+  },
+  {
+    "name": "Canal Womtv (720p)",
+    "logo": "https://i.imgur.com/Nr4muMP.jpeg",
+    "url": "https://live.amelbatv.co:81/womtvlive/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "CanalWomtv.co@SD"
   },
   {
     "name": "Chocolate FM (720p)",
@@ -8396,6 +8431,13 @@
     "tvg-id": "DiscoveryChannelLatinAmerica.us@South"
   },
   {
+    "name": "Discovery Home & Health Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png",
+    "url": "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "DiscoveryHomeHealthLatinAmerica.mx@Panregional"
+  },
+  {
     "name": "Discovery Home & Health Latin America South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8",
@@ -10136,6 +10178,13 @@
     "tvg-id": "AMP1.us@SD"
   },
   {
+    "name": "Antena 3 Internacional (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png",
+    "url": "http://138.59.177.78:9999/play/a08q/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Antena3Internacional.es@SD"
+  },
+  {
     "name": "Antena Seis TV (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/9Nh2mo9.png",
     "url": "https://video1.azulstream.com:8081/antenaseistv/index.m3u8",
@@ -10411,9 +10460,9 @@
   {
     "name": "Canal 1 (Colombia) (1080p)",
     "logo": "https://i.imgur.com/YFywPLC.png",
-    "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
+    "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal1.co@SD"
+    "tvg-id": "Canal1.cr@SD"
   },
   {
     "name": "Canal 1 Nuble (1080p)",
@@ -13312,6 +13361,16 @@
     "tvg-id": "TeleFormula.mx@SD"
   },
   {
+    "name": "Teleguarico (1280p)",
+    "logo": "https://i.imgur.com/omZQfq0.jpeg",
+    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://teleguarico.com/"
+    },
+    "tvg-id": "Teleguarico.ve@SD"
+  },
+  {
     "name": "Teleislas (720p)",
     "logo": "https://i.imgur.com/aKHGRyk.png",
     "url": "http://190.61.47.54:8000/play/a015/index.m3u8",
@@ -13539,6 +13598,13 @@
     "tvg-id": "TLEstrella.bo@SD"
   },
   {
+    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
+    "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TLPlusSantaAna.sv@HD"
+  },
+  {
     "name": "TN8 (1080p)",
     "logo": "https://i.imgur.com/m0Zdxiz.png",
     "url": "https://streamingcws30.com/tn8/videotn8/playlist.m3u8",
@@ -13579,6 +13645,13 @@
     "url": "http://181.78.211.244:8005/play/a09g/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TNTLatinAmerica.us@Colombia"
+  },
+  {
+    "name": "TNT Latin America Pacific (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+    "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TNTLatinAmerica.us@Pacific"
   },
   {
     "name": "TRC TV (720p)",
@@ -13656,6 +13729,13 @@
     "url": "https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVCentroHD.hn@SD"
+  },
+  {
+    "name": "TV Chile (1080p)",
+    "logo": "https://i.imgur.com/oYFto0V.png",
+    "url": "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVChile.cl@SD"
   },
   {
     "name": "TV Color Canal 36 (720p)",
