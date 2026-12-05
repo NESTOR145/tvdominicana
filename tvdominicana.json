@@ -1658,7 +1658,8 @@
     "logo": "https://i.postimg.cc/MpwgyVZj/TELENORD-CANAL-12.png",
     "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "telenordcanal12.do@SD"
+    "tvg-id": "telenordcanal12.do@SD",
+    "country": "DO"
   },
   {
     "name": "TELENORD-CANAL 8",
@@ -4021,13 +4022,6 @@
     "url": "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "324.TV"
-  },
-  {
-    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
-    "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
-    "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "4DmasNoticiasTV.py@SD"
   },
   {
     "name": "A24 (1080p)",
@@ -7984,13 +7978,6 @@
     "tvg-id": "AELatinAmerica.us@Panregional"
   },
   {
-    "name": "AbejalesTV (720p)",
-    "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
-    "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "AbejalesTV.ve@HD"
-  },
-  {
     "name": "ADA TV",
     "logo": "https://i.postimg.cc/FRBZbrx4/ADA-TV.jpg",
     "url": "https://live-evg10.tv360.bitel.com.pe/bitel/alasdeaguilaSRT/playlist.m3u8",
@@ -8125,13 +8112,6 @@
     "url": "https://live.obslivestream.com/autenticatvmux/tracks-v1a1/mono.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "novastartv"
-  },
-  {
-    "name": "AYSEN TV",
-    "logo": "https://i.postimg.cc/MTLvXKDG/AYSEN-TV.png",
-    "url": "https://v1.tustreaming.cl/aysentv/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "aysentv"
   },
   {
     "name": "AZTECA INTERNACIONAL",
