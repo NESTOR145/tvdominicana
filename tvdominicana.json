@@ -92,7 +92,7 @@
   {
     "name": "COLOR VISION 9",
     "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(M2cTysaf8nllh5SynPkDflUbSKqf0nKMU8SX5d6V9y2uZajPhGFN77Um0ExL6TJa0jZfq_MJLGU0h9xm4h0btHwG_d3reHMkGXvdduylj-WZxw-vIlj6L1tgsBmcLh5Liq1kPZ9tHXa53lO0-uScoNliPfO3cJmg7tp0pZl0zre239q-legLXgBvG_3T3IXu)/dm/009/3/x7gy059/d/live-h264-480.m3u8?startdate=2026-10-26T12%3A01%3A16%2B0000#cell=lcf-eu-north-1b",
+    "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "ColorVision.do@SD",
     "country": "DO"
@@ -1654,6 +1654,13 @@
     "country": "DO"
   },
   {
+    "name": "TELENORD-CANAL 12",
+    "logo": "https://i.postimg.cc/MpwgyVZj/TELENORD-CANAL-12.png",
+    "url": "https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "telenordcanal12.do@SD"
+  },
+  {
     "name": "TELENORD-CANAL 8",
     "logo": "https://i.postimg.cc/FzYCg7mJ/TELENORD.jpg",
     "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8",
@@ -2436,9 +2443,12 @@
   {
     "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-    "url": "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
+    "url": "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "HBOPopLatinAmerica.us@SD"
+    "tvg-id": "HBOPopLatinAmerica.us@SD",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+    }
   },
   {
     "name": "HBO Xtreme Latin America",
@@ -4951,6 +4961,20 @@
     "tvg-id": "DSports2.us@Panregional"
   },
   {
+    "name": "DSports Uruguay Premium (1080p)",
+    "logo": "https://i.imgur.com/d2ZVpVo.png",
+    "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "DSportsUruguayPremium.uy@SD"
+  },
+  {
+    "name": "Entel Gol+ (1080p)",
+    "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
+    "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "EntelGolPlus.bo@SD"
+  },
+  {
     "name": "ESPN 2 Latin America Colombia (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
     "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
@@ -5111,6 +5135,13 @@
     "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "FOXCentral.mx@Nicaragua"
+  },
+  {
+    "name": "FOX Central Pamana (1080p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "url": "http://186.33.57.100:8000/play/a2oo/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "FOXCentral.mx@Pamana"
   },
   {
     "name": "Fox Deportes (720p)",
@@ -5761,6 +5792,13 @@
     "url": "https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "LaX.pr@SD"
+  },
+  {
+    "name": "LaPuraCrema Television (1080p)",
+    "logo": "https://i.imgur.com/EJf1eRt.png",
+    "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "LaPuraCremaTelevision.ve@SD"
   },
   {
     "name": "LIRA TV INTERNACIONAL",
@@ -7960,6 +7998,13 @@
     "tvg-id": "adatv"
   },
   {
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AdultSwim.us@East"
+  },
+  {
     "name": "Adult Swim West [Not 24/7;Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
@@ -8646,9 +8691,9 @@
   {
     "name": "ES TU TELE",
     "logo": "https://i.postimg.cc/zD0FqnKz/ES-TU-TELE.jpg",
-    "url": "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8",
+    "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16818&live=1&avod=1&cb=[CACHEBUSTER]&site_page=https%3A%2F%2Ftdtchannels.com&site_name=tdtchannels&hls_marker=1&content_cat=IAB1&content_genre=Entertainment&content_id=Estutele&content_language=es&content_rating=TV-G&content_title=Estutele&coppa=0&ssai_enabled=1",
     "group-title": "VARIEDADES",
-    "tvg-id": "estutele"
+    "tvg-id": "EsTuTele.TV"
   },
   {
     "name": "Estacion Limache TV (720p)",
@@ -9234,9 +9279,9 @@
   {
     "name": "Pasiones Latin America (1080p)",
     "logo": "https://i.imgur.com/VGnbWjO.png",
-    "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
+    "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "PasionesLatinAmerica.us@SD"
+    "tvg-id": "PasionesLatinAmerica.us@HD"
   },
   {
     "name": "Platzi TV (1080p)",
@@ -10288,6 +10333,13 @@
     "url": "http://190.181.61.93:8000/play/a00g/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "AsiesmiPuebloTV.bo@SD"
+  },
+  {
+    "name": "ATB (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
+    "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ATB.bo@LaPaz"
   },
   {
     "name": "Atlantis Radio TV (720p)",
@@ -11895,6 +11947,13 @@
     "tvg-id": "IVC.ve@Venezuela"
   },
   {
+    "name": "IVC Panregional (1080p)",
+    "logo": "https://i.imgur.com/HyXYR2o.png",
+    "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "IVC.ve@Panregional"
+  },
+  {
     "name": "Justicia TV (Mexico) (720p)",
     "logo": "https://i.imgur.com/zyAS1hk.png",
     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
@@ -12836,7 +12895,7 @@
   {
     "name": "RedADvenir TV (360p) [Not 24/7]",
     "logo": "https://i.imgur.com/WGkMt2j.png",
-    "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2q0/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RedADvenirTV.bo@SD"
   },
@@ -13691,9 +13750,9 @@
   {
     "name": "Trece (Colombia) (1080p)",
     "logo": "https://i.imgur.com/jsuXXIg.png",
-    "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
+    "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Trece.co@SD"
+    "tvg-id": "Trece.es@SD"
   },
   {
     "name": "Trivu (1080p)",
@@ -14134,6 +14193,13 @@
     "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Unitel.bo@LaPaz"
+  },
+  {
+    "name": "Unitel (Bolivia) Tarija (1080p)",
+    "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
+    "url": "https://edge.enhdtv.com/global/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Unitel.bo@Tarija"
   },
   {
     "name": "Uniteve (720p) [Not 24/7]",
