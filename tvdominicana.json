@@ -186,14 +186,6 @@
     "country": "DO"
   },
   {
-    "name": "RNN CANAL 27",
-    "logo": "https://i.postimg.cc/1zFxPVw5/RNN-NOTICIAS.jpg",
-    "url": "https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "rnncanal27.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "CENOVISION TV",
     "logo": "https://i.postimg.cc/WbCKyxJn/CENOVISION-TV.jpg",
     "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
@@ -3510,13 +3502,6 @@
     "url": "http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "disney"
-  },
-  {
-    "name": "Disney XD (United States) (720p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "DisneyXD.us@East"
   },
   {
     "name": "Dreiko TV (720p) [Not 24/7]",
