@@ -378,14 +378,6 @@
     "country": "DO"
   },
   {
-    "name": "BONAO TV",
-    "logo": "https://i.postimg.cc/15RQzpS0/BONAO-TV.jpg",
-    "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "bonaotv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "Bonches Latinos TV (720p)",
     "logo": "https://i.imgur.com/Kp8x0NS.png",
     "url": "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8",
@@ -958,14 +950,6 @@
     "country": "DO"
   },
   {
-    "name": "Maimon TV Canal 3 (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/twldaaC.png",
-    "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "MaimonTVCanal3.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "MAKAO TV",
     "logo": "https://i.postimg.cc/w38r1mzr/MAKAO-TV.png",
     "url": "https://live.obslivestream.com/makaomux/tracks-v1a1/mono.m3u8",
@@ -1019,14 +1003,6 @@
     "url": "http://200.7.219.221:8088/live/livetv/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "markatvrd.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Marla Vision (576p) [Not 24/7]",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
-    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "MarlaVision.do@SD",
     "country": "DO"
   },
   {
@@ -1943,14 +1919,6 @@
     "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "xtremochannel.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Yunavision (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/YjceEv5.png",
-    "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Yunavision.do@SD",
     "country": "DO"
   },
   {
@@ -3052,13 +3020,6 @@
     "url": "https://jmp2.uk/plu-5ea71d48af1d0b0007d837f4.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "TheNewDetectives.us@LatAm"
-  },
-  {
-    "name": "TODO CINE",
-    "logo": "https://i.postimg.cc/Hs7p03dt/TODO-CINE.jpg",
-    "url": "https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "todocine"
   },
   {
     "name": "TVE Star (576p)",
