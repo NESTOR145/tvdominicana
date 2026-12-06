@@ -82,14 +82,6 @@
     "country": "DO"
   },
   {
-    "name": "TELEANTILLAS",
-    "logo": "https://i.imgur.com/G1pJZkC.png",
-    "url": "https://hls.tvabierta.net/hls/010.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "teleantillas.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "COLOR VISION 9",
     "logo": "https://i.postimg.cc/251jSZT2/COLOR-VISION.png",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
@@ -159,14 +151,6 @@
     "url": "https://edge.essastream.com/noticias16/tracks-v1a1/mono.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "noticias16.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "CDN DEPORTES",
-    "logo": "https://i.postimg.cc/qqbHm7md/CDN-DEPORTES.jpg",
-    "url": "https://hls.tvabierta.net/hls/036.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "cdndeportes.do@SD",
     "country": "DO"
   },
   {
@@ -575,14 +559,6 @@
     "url": "https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "ColomeTV.do@HD",
-    "country": "DO"
-  },
-  {
-    "name": "Coral 39 (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/k6cv9A9.png",
-    "url": "https://hls.tvabierta.net/hls/039.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Coral39.do@SD",
     "country": "DO"
   },
   {
@@ -1286,14 +1262,6 @@
     "country": "DO"
   },
   {
-    "name": "QUISQUEYA TV CANAL 17",
-    "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
-    "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyatvcanal17.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "R Television [Not 24/7]",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
     "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
@@ -1614,14 +1582,6 @@
     "country": "DO"
   },
   {
-    "name": "Telemedios Canal 8 (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/xhEAw7z.png",
-    "url": "https://hls.tvabierta.net/hls/008.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "TelemediosCanal8.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "Telemetro TV [Not 24/7]",
     "logo": "https://imgur.com/Ck2NL0t.png",
     "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
@@ -1699,14 +1659,6 @@
     "url": "http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8?PlaylistM3UCL",
     "group-title": "DOMINICANOS",
     "tvg-id": "teleunion.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Teleuniverso (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/gQev8ST.png",
-    "url": "https://hls.tvabierta.net/hls/029.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "Teleuniverso.do@SD",
     "country": "DO"
   },
   {
@@ -4314,13 +4266,6 @@
     "tvg-id": "LatinaNoticias247.pe@SD"
   },
   {
-    "name": "Le Monde en 24h",
-    "logo": "https://i.imgur.com/2igwi7g.png",
-    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "LeMondeen24h.cd@SD"
-  },
-  {
     "name": "Lenca TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fc5IHSy.png",
     "url": "https://lencatelevision.com/hls/stream.m3u8",
@@ -4333,13 +4278,6 @@
     "url": "https://limited2.todostreaming.es/live/m95-livestream.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "M95TelevisionMarbella.es@SD"
-  },
-  {
-    "name": "Maya TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",
-    "url": "https://media.streambrothers.com:19360/8036/8036.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "MayaTV.hn@SD"
   },
   {
     "name": "Mega TV (Paraguay) (1080p)",
@@ -5644,13 +5582,6 @@
     "url": "https://stream.farra.com.py/live/farra_low.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FarraPlay.py@SD"
-  },
-  {
-    "name": "Fiesta TV",
-    "logo": "https://i.imgur.com/42wImV2.png",
-    "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FiestaTV.co@SD"
   },
   {
     "name": "FM Mundo (1080p)",
@@ -6968,13 +6899,6 @@
     "tvg-id": "30bethel"
   },
   {
-    "name": "Canal 6 Viento Recio",
-    "logo": "https://i.imgur.com/liyTNzK.png",
-    "url": "https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "Canal6VientoRecio.ar@SD"
-  },
-  {
     "name": "Canal 63 TV Catolico Corinto (720p)",
     "logo": "https://i.imgur.com/SJigdlY.jpeg",
     "url": "http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8",
@@ -7631,13 +7555,6 @@
     "url": "https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "RadioHogar.pa@SD"
-  },
-  {
-    "name": "Radio San Cristobal 88.7 FM",
-    "logo": "https://i.imgur.com/zaJhBdj.png",
-    "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "RadioSanCristobal887FM.py@SD"
   },
   {
     "name": "Radio Suyai TV (1080p)",
@@ -8785,13 +8702,6 @@
     "url": "https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Girovisual.cl@SD"
-  },
-  {
-    "name": "GO TV (720p)",
-    "logo": "https://i.ibb.co/jkvYVyz/Captura.png",
-    "url": "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "GOTV.py@SD"
   },
   {
     "name": "GRACIA TV",
@@ -11682,13 +11592,6 @@
     "tvg-id": "ElNueve.ar@SD"
   },
   {
-    "name": "El Radar (720p)",
-    "logo": "https://cdn.m3u.cl/logo/1743_El_Radar.png",
-    "url": "https://video.ipstream.cl:3459/hybrid/play.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "ElRadar.cl@SD"
-  },
-  {
     "name": "El Trece Internacional Latin America",
     "logo": "https://i.imgur.com/Vo6prbh.png",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
@@ -14298,13 +14201,6 @@
     "url": "http://138.121.15.230:9002/USA/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "USANetworkLatinAmerica.us@Panregional"
-  },
-  {
-    "name": "USIL TV (1080p)",
-    "logo": "https://i.imgur.com/9OXF9EK.png",
-    "url": "https://eu1.servers10.com:8081/8162/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "USILTV.pe@SD"
   },
   {
     "name": "UTV (Chile) (720p)",
