@@ -76,7 +76,7 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://cdndirector.dailymotion.com/cdn/live/video/x80ac48.m3u8?sec=-S87UR7cXgAd7Wldxai3GH6y0O_yo2fffzy5MbGJpw5yr21Vl889jAe6lfhDwu7m1OkUekaryKr3MjZepozsSvtNAJrvOCzMyZiOKlr8n9OKLFKu-MWrQeNcmpE1qirh",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
@@ -2381,9 +2381,12 @@
   {
     "name": "HBO Family Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
-    "url": "http://45.171.64.30:6060/play/a00k/index.m3u8",
+    "url": "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "HBOFamilyLatinAmerica.us@SD"
+    "tvg-id": "HBOFamilyLatinAmerica.us@HD",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+    }
   },
   {
     "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
@@ -10750,9 +10753,9 @@
   {
     "name": "Canal 4 (720p)",
     "logo": "https://i.imgur.com/5arZEgO.png",
-    "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal4.cr@SD"
+    "tvg-id": "Canal4.uy@SD"
   },
   {
     "name": "Canal 4 Esquel (720p)",
@@ -12600,6 +12603,13 @@
     "tvg-id": "RadioCentro.bo@SD"
   },
   {
+    "name": "Radio Chiloe (720p)",
+    "logo": "https://cdn.m3u.cl/logo/409_Radio_Chiloe.png",
+    "url": "https://videostream.chileservidores.com:8081/chiloe1/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RadioChiloe.cl@SD"
+  },
+  {
     "name": "Radio Coatan Canal 21",
     "logo": "https://i.imgur.com/569xc5o.png",
     "url": "https://s2.tvdatta.com:3112/hybrid/play.m3u8",
@@ -13856,9 +13866,9 @@
   {
     "name": "TV MAX (720p)",
     "logo": "https://i.imgur.com/JFBpDJ1.jpeg",
-    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8",
+    "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "TVMAX.pe@SD"
+    "tvg-id": "TVMax.pa@SD"
   },
   {
     "name": "TV Migrante (720p)",
