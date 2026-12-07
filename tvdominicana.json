@@ -76,7 +76,7 @@
   {
     "name": "TELESISTEMA 11",
     "logo": "https://i.postimg.cc/wTdj8WJx/TELESISTEMA.jpg",
-    "url": "https://cdndirector.dailymotion.com/cdn/live/video/x80ac48.m3u8?sec=ZP7QZQ5frU8q1m7fl3RfYnL4GX7fPbYRxeRS2dRP8y1BCXcUFB5v9rS1-sX2k2pGDdQ6AHyvPz8mZ646LzJS1eH0vmTkFUg5eApZvRSOAYLZbByByTmCjawZqHrr6vP2",
+    "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "Telesistema11.do@SD",
     "country": "DO"
@@ -4230,6 +4230,13 @@
     "tvg-id": "LatinaNoticias247.pe@SD"
   },
   {
+    "name": "Le Monde en 24h",
+    "logo": "https://i.imgur.com/2igwi7g.png",
+    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "LeMondeen24h.cd@SD"
+  },
+  {
     "name": "Lenca TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fc5IHSy.png",
     "url": "https://lencatelevision.com/hls/stream.m3u8",
@@ -4868,6 +4875,13 @@
     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "DTPlay.bo@SD"
+  },
+  {
+    "name": "El Canal del Futbol (576p)",
+    "logo": "https://i.imgur.com/Wj5ZaJw.png",
+    "url": "http://186.33.57.100:8000/play/a2bk/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "ElCanaldelFutbol.ec@SD"
   },
   {
     "name": "Entel Gol+ (1080p)",
@@ -7144,6 +7158,13 @@
     "tvg-id": "ewtn"
   },
   {
+    "name": "EWTN (United States) Latin America (1080p)",
+    "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
+    "url": "http://38.250.174.39:8199/play/a02y/index.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "EWTN.us@LatinAmerica"
+  },
+  {
     "name": "EWTN (United States) Spanish (720p) [Geo-blocked]",
     "logo": "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw",
     "url": "https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8",
@@ -8635,7 +8656,7 @@
   {
     "name": "FUERTEVENTURA TV",
     "logo": "https://i.postimg.cc/mgdfqVGk/FUERTEVENTURA-TV.jpg",
-    "url": "https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8",
+    "url": "https://live.lancelot.tv/directo/fuerteventura.television/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "fuerteventura"
   },
@@ -8799,6 +8820,13 @@
     "url": "https://tv-omega-nine.vercel.app/hls/live.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "invasivatv"
+  },
+  {
+    "name": "Investigation Discovery Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+    "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "InvestigationDiscoveryLatinAmerica.us@Panregional"
   },
   {
     "name": "Investigation Discovery Latin America South",
@@ -10041,6 +10069,13 @@
     "tvg-id": "AGRFMTV.py@SD"
   },
   {
+    "name": "Ahora TV (Spain)",
+    "logo": "https://i.imgur.com/pJjzVb2.png",
+    "url": "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "AhoraTV.es@SD"
+  },
+  {
     "name": "Aire de Santa Fe (1080p)",
     "logo": "https://files.catbox.moe/9tm8wx.png",
     "url": "https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8",
@@ -10714,9 +10749,9 @@
   {
     "name": "Canal 4 (720p)",
     "logo": "https://i.imgur.com/5arZEgO.png",
-    "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+    "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal4.uy@SD"
+    "tvg-id": "Canal4.cr@SD"
   },
   {
     "name": "Canal 4 Esquel (720p)",
@@ -10808,6 +10843,13 @@
     "url": "https://online.coopmorteros.coop/canal50/vivo.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal50Morteros.ar@SD"
+  },
+  {
+    "name": "Canal 6 (El Salvador) (576p)",
+    "logo": "https://i.imgur.com/M4muPLK.png",
+    "url": "http://186.33.57.100:8000/play/a1x9/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal6.sv@SD"
   },
   {
     "name": "Canal 6 Posadas (1080p)",
@@ -11281,6 +11323,13 @@
     "url": "https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CiudadTVResistencia.ar@SD"
+  },
+  {
+    "name": "Ciudadano Radio (1080p)",
+    "logo": "https://cdn.m3u.cl/logo/1655_Ciudadano_Radio.png",
+    "url": "https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CiudadanoRadio.cl@SD"
   },
   {
     "name": "Club TV (720p)",
@@ -13428,6 +13477,13 @@
     "url": "http://181.78.121.15:8000/play/a001/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Telemetro.pa@SD"
+  },
+  {
+    "name": "Telemino (1080p)",
+    "logo": "https://i.imgur.com/8hWehAQ.png",
+    "url": "https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Telemino.es@SD"
   },
   {
     "name": "Telemundo Internacional (1080p)",
