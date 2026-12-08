@@ -1238,6 +1238,13 @@
     "country": "DO"
   },
   {
+    "name": "QUISQUEYA TV CANAL 17",
+    "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
+    "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "quisqueyatvcanal17.do@SD"
+  },
+  {
     "name": "R Television [Not 24/7]",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
     "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
@@ -8051,6 +8058,13 @@
     "tvg-id": "BacanTeVeo.ec@SD"
   },
   {
+    "name": "Bolivia Punto TV (1080p)",
+    "logo": "https://i.imgur.com/8sQw9Aj.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "BoliviaPuntoTV.bo@SD"
+  },
+  {
     "name": "Buena TV (1080p)",
     "logo": "https://i.imgur.com/tsajuxi.png",
     "url": "https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8",
@@ -9551,6 +9565,13 @@
     "tvg-id": "telesafor"
   },
   {
+    "name": "Tele UV [Not 24/7]",
+    "logo": "https://i.imgur.com/8MdUH69.jpeg",
+    "url": "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TeleUV.mx@SD"
+  },
+  {
     "name": "TELECOLOR HD",
     "logo": "https://i.postimg.cc/wxbJnK7q/TELECOLOR-HD.jpg",
     "url": "https://live.obslivestream.com/telecolormux/index.m3u8",
@@ -10439,6 +10460,13 @@
     "url": "https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Cadena103TV.ar@SD"
+  },
+  {
+    "name": "California Medios TV (720p)",
+    "logo": "https://i.imgur.com/IDvpRNI.png",
+    "url": "https://s5.mexside.net:1936/medios/medios/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CaliforniaMediosTV.mx@SD"
   },
   {
     "name": "CaliTV (1080p)",
@@ -11929,7 +11957,7 @@
   {
     "name": "La 1 Catalunya (720p)",
     "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
-    "url": "https://ztnr.rtve.es/ztnr/3293681.m3u8",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "La1Catalunya.es@SD"
   },
@@ -12549,6 +12577,13 @@
     "url": "https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "QollasuyoTV.pe@SD"
+  },
+  {
+    "name": "RA Television (720p)",
+    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RATelevision.bo@SD"
   },
   {
     "name": "Radio America TV (720p)",
