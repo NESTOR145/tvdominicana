@@ -402,6 +402,13 @@
     "country": "DO"
   },
   {
+    "name": "Canal 70 (1080p)",
+    "logo": "https://imgur.com/LfcHA2d.jpg",
+    "url": "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Canal70.do@HD"
+  },
+  {
     "name": "CANAL DEL SOL",
     "logo": "https://i.postimg.cc/c1bvkVx7/CANAL-DEL-SOL.png",
     "url": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
@@ -1348,6 +1355,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "siembratv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Simavision Canal 18 (1080p)",
+    "logo": "https://i.imgur.com/io9o30K.jpg",
+    "url": "https://stream1.28tv.online/Simavision/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "SimavisionCanal18.do@SD"
   },
   {
     "name": "SiTV (1080p) [Not 24/7]",
@@ -8367,6 +8381,13 @@
     "tvg-id": "DeFianceMedia.pr@SD"
   },
   {
+    "name": "Dejate de Historias TV",
+    "logo": "https://i.imgur.com/Vortgm7.png",
+    "url": "https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "DejatedeHistoriasTV.es@SD"
+  },
+  {
     "name": "Del Rey TV (1080p)",
     "logo": "https://i.imgur.com/Zjxvg9u.jpeg",
     "url": "https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8",
@@ -13745,6 +13766,13 @@
     "url": "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TuTV.ve@SD"
+  },
+  {
+    "name": "TV Almassora (1080p)",
+    "logo": "https://i.imgur.com/syeJXGh.png",
+    "url": "https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVAlmassora.es@SD"
   },
   {
     "name": "TV Bella Asuncion",
