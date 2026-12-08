@@ -1242,7 +1242,8 @@
     "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyatvcanal17.do@SD"
+    "tvg-id": "quisqueyatvcanal17.do@SD",
+    "country": "DO"
   },
   {
     "name": "R Television [Not 24/7]",
@@ -7334,13 +7335,6 @@
     "tvg-id": "JosueTV.sv@SD"
   },
   {
-    "name": "Jubilo TV (720p)",
-    "logo": "https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png",
-    "url": "http://173.249.60.54/hls/jubilotv.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "JubiloTV.gt@SD"
-  },
-  {
     "name": "Kerusso TV (720p)",
     "logo": "https://i.imgur.com/S79uof0.png",
     "url": "https://s.emisoras.tv:8081/kerussotv/index.m3u8",
@@ -12126,13 +12120,6 @@
     "tvg-id": "MarsellaTV.co@SD"
   },
   {
-    "name": "Mas Norte TV [Not 24/7]",
-    "logo": "https://i.imgur.com/NmsWlj6.jpeg",
-    "url": "https://live.arnoproducciones.com/hls/norte.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "MasNorteTV.co@SD"
-  },
-  {
     "name": "Mas Radio TV (1080p)",
     "logo": "https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png",
     "url": "https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8",
@@ -14344,13 +14331,6 @@
     "url": "https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "VTVValledeAconcagua.cl@SD"
-  },
-  {
-    "name": "Waldivision Internacional",
-    "logo": "https://i.imgur.com/NB8pfpb.png",
-    "url": "https://media.streambrothers.com:19360/8308/8308.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "WaldivisionInternacional.hn@SD"
   },
   {
     "name": "WAPA-TV 4.1 (1080p) [Not 24/7]",
