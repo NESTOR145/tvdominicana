@@ -1160,9 +1160,9 @@
   {
     "name": "ONDA TV",
     "logo": "https://i.postimg.cc/dVvqX7Cn/ONDA-TV.png",
-    "url": "https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8",
+    "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "OndaTV.pe@SD",
+    "tvg-id": "ondatv.do@SD",
     "country": "DO"
   },
   {
@@ -3262,6 +3262,13 @@
     "url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "BobEsponjaPantalonesCuadrados.us@LatAm"
+  },
+  {
+    "name": "Boing (Spain)",
+    "logo": "https://i.imgur.com/nUYuCAP.png",
+    "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "Boing.es@SD"
   },
   {
     "name": "Boomerang (United States) (720p)",
@@ -8750,6 +8757,13 @@
     "tvg-id": "Girovisual.cl@SD"
   },
   {
+    "name": "GO TV (720p)",
+    "logo": "https://i.ibb.co/jkvYVyz/Captura.png",
+    "url": "https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "GOTV.py@SD"
+  },
+  {
     "name": "GRACIA TV",
     "logo": "https://i.postimg.cc/L4DZYYpy/GRACIA-TV.png",
     "url": "https://v4.tustreaming.cl/graciatv/index.m3u8",
@@ -9830,9 +9844,9 @@
   {
     "name": "UNITEL",
     "logo": "https://i.postimg.cc/DwPWcRGP/UNITEL-TV.jpg",
-    "url": "http://190.181.61.93:8000/play/1909/index.m3u8",
+    "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "Unitel.bo@SantaCruz"
+    "tvg-id": "unitel"
   },
   {
     "name": "UNIVERS TV",
@@ -14453,6 +14467,13 @@
     "url": "https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "VTVValledeAconcagua.cl@SD"
+  },
+  {
+    "name": "Waldivision Internacional",
+    "logo": "https://i.imgur.com/NB8pfpb.png",
+    "url": "https://media.streambrothers.com:19360/8308/8308.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "WaldivisionInternacional.hn@SD"
   },
   {
     "name": "WAPA-TV 4.1 (1080p) [Not 24/7]",
