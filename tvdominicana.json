@@ -378,6 +378,13 @@
     "country": "DO"
   },
   {
+    "name": "BONAO TV",
+    "logo": "https://i.postimg.cc/15RQzpS0/BONAO-TV.jpg",
+    "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "bonaotv.do@SD"
+  },
+  {
     "name": "Bonches Latinos TV (720p)",
     "logo": "https://i.imgur.com/Kp8x0NS.png",
     "url": "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8",
@@ -956,6 +963,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "luzdivinatv.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Maimon TV Canal 3 (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/twldaaC.png",
+    "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "MaimonTVCanal3.do@SD"
   },
   {
     "name": "MAKAO TV",
@@ -1936,6 +1950,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "xtremochannel.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "Yunavision (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/YjceEv5.png",
+    "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "Yunavision.do@SD"
   },
   {
     "name": "ZINC NOMBRE TV",
@@ -3789,7 +3810,7 @@
   {
     "name": "Solidaria TV",
     "logo": "https://graph.facebook.com/solidariatv/picture?width=200&height=200",
-    "url": "https://stream.visual777.com/hls/out_2000/index.m3u8",
+    "url": "https://stream.visual777.com/hls/out_3071/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "Solidaria.TV"
   },
@@ -4471,6 +4492,13 @@
     "url": "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "RTenEspanol.ru"
+  },
+  {
+    "name": "RTU (1080p)",
+    "logo": "https://i.imgur.com/1OWvMP4.png",
+    "url": "http://186.33.57.100:8000/play/a22c/index.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "RTU.ec@SD"
   },
   {
     "name": "SC Currents (1080p)",
@@ -5531,6 +5559,13 @@
     "tvg-id": "E40.py@SD"
   },
   {
+    "name": "Ecua Stereo Radio TV (720p)",
+    "logo": "https://i.imgur.com/tnFZY5O.png",
+    "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "EcuaStereoRadioTV.ec@SD"
+  },
+  {
     "name": "El Sol Network TV (1080p)",
     "logo": "https://i.imgur.com/TIH3zlP.png",
     "url": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8",
@@ -5703,6 +5738,13 @@
     "url": "https://movil.ejeserver.com/live/lamoradatv.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "LaMoradaRadioTV.co@SD"
+  },
+  {
+    "name": "La Perla Radio TV (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/8wDMgmB.jpg",
+    "url": "https://eu1.servers10.com:8081/8068/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "LaPerlaRadioTV.ec@SD"
   },
   {
     "name": "La Top 102.9 (720p)",
@@ -6229,6 +6271,13 @@
     "tvg-id": "RadioOndaDigital.pe@SD"
   },
   {
+    "name": "Radio Online EC (720p)",
+    "logo": "https://i.imgur.com/mZUtvkW.png",
+    "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "RadioOnlineEC.ec@SD"
+  },
+  {
     "name": "Radio Pudahuel (720p)",
     "logo": "https://cdn.m3u.cl/logo/429_Pudahuel_FM.png",
     "url": "https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8",
@@ -6241,6 +6290,13 @@
     "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "RadioRealpolitik.ar@SD"
+  },
+  {
+    "name": "Radio Rocafuerte TV (1080p)",
+    "logo": "https://i.imgur.com/GPoIN7H.png",
+    "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "RadioRocafuerteTV.ec@SD"
   },
   {
     "name": "Radio Rumba TV (720p)",
@@ -7839,6 +7895,13 @@
     "tvg-id": "VTVCanal17.bo@SD"
   },
   {
+    "name": "WCLO 50.1 (720p)",
+    "logo": "https://publicfiles.fcc.gov/api/manager/download/entity/logo/3255/tv",
+    "url": "https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "WCLO501.pr@SD"
+  },
+  {
     "name": "WECN (720p)",
     "logo": "https://i.imgur.com/NYBZBY0.png",
     "url": "https://59825a54e4454.streamlock.net:8443/pastorairisn394/pastorairisn394/chunklist_w239411719.m3u8",
@@ -8351,9 +8414,9 @@
   {
     "name": "COSMOS TV",
     "logo": "https://i.postimg.cc/P53M37qL/COSMOS-TV.jpg",
-    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+    "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "cosmos"
+    "tvg-id": "CosmosTv.ar@SD"
   },
   {
     "name": "Crimen & Historia (720p)",
@@ -9032,6 +9095,13 @@
     "url": "https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist_1080.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "martitv"
+  },
+  {
+    "name": "Mas Network Television (720p)",
+    "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "MasNetworkTelevision.ve@SD"
   },
   {
     "name": "Mas Talk (1080p)",
@@ -11187,6 +11257,13 @@
     "tvg-id": "CanalSierradeCadiz.es@SD"
   },
   {
+    "name": "Canal Sur (1080p)",
+    "logo": "https://i.imgur.com/LMoIpU2.jpg",
+    "url": "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalSur.ec@SD"
+  },
+  {
     "name": "Canal Sur 2 (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png",
     "url": "https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8",
@@ -11346,6 +11423,13 @@
     "url": "https://movil.ejeserver.com/live/cncbuga.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CNCBugavision.co@SD"
+  },
+  {
+    "name": "CNC Cajamarca (1080p)",
+    "logo": "https://i.imgur.com/l9OJjoT.png",
+    "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CNCCajamarca.pe@SD"
   },
   {
     "name": "CNC Pereira (720p)",
@@ -11734,6 +11818,13 @@
     "url": "http://200.59.191.177:8000/play/a0p7/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "GaliciaTVAmerica.es@SD"
+  },
+  {
+    "name": "Gamavision (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gamavisi%C3%B3n2018new.png",
+    "url": "http://181.78.211.244:8000/play/a0a2/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Gamavision.ec@SD"
   },
   {
     "name": "Gen",
@@ -12312,6 +12403,13 @@
     "url": "https://tv1.ninatv.cl/hls/stream.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "NinaTV.cl@SD"
+  },
+  {
+    "name": "Nortvision (720p)",
+    "logo": "https://i.imgur.com/MLzcPgT.jpg",
+    "url": "https://server.asilivehd.com/live/nortvisi.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Nortvision.ec@SD"
   },
   {
     "name": "NSTV (1080p)",
@@ -12951,6 +13049,13 @@
     "tvg-id": "RTRTV.ec@SD"
   },
   {
+    "name": "RTS (1080p)",
+    "logo": "https://i.imgur.com/PML8cJA.png",
+    "url": "http://186.33.57.100:8000/play/a19l/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RTS.ec@SD"
+  },
+  {
     "name": "RTV (Ecuador) (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/DzxGHRZ.png",
     "url": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
@@ -13298,7 +13403,7 @@
   {
     "name": "TC Television (1080p)",
     "logo": "https://i.imgur.com/okK02EN.png",
-    "url": "http://45.224.97.181:9999/TC/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2bd/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TCTelevision.ec@SD"
   },
@@ -13345,6 +13450,13 @@
     "tvg-id": "TeleUno.cr@SD"
   },
   {
+    "name": "Teleamazonas (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png",
+    "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Teleamazonas.ec@Quito"
+  },
+  {
     "name": "Teleangol (720p)",
     "logo": "https://i.imgur.com/nhPFGs8.png",
     "url": "https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3u8",
@@ -13378,6 +13490,13 @@
     "url": "http://45.238.141.222:8000/play/a0pf/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Teleceiba.hn@SD"
+  },
+  {
+    "name": "Telecosta (720p)",
+    "logo": "https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",
+    "url": "https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Telecosta.gt@SD"
   },
   {
     "name": "Telefe (1080p)",
@@ -14002,6 +14121,13 @@
     "tvg-id": "TV5Linares.cl@SD"
   },
   {
+    "name": "TVC (Ecuador) (1080p)",
+    "logo": "https://i.imgur.com/zhdIwlm.png",
+    "url": "http://186.33.57.100:8000/play/a19k/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVC.ec@SD"
+  },
+  {
     "name": "TVC Network (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/S1xiWB3.png",
     "url": "https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8",
@@ -14024,6 +14150,13 @@
     "url": "http://45.226.205.96:48000/play/a0dn/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVes.ve@SD"
+  },
+  {
+    "name": "TVGE Internacional (720p)",
+    "logo": "https://i.imgur.com/nwaiGER.png",
+    "url": "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVGEInternacional.gq@SD"
   },
   {
     "name": "TVM para ti (1080p)",
