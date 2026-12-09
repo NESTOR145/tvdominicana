@@ -382,7 +382,8 @@
     "logo": "https://i.postimg.cc/15RQzpS0/BONAO-TV.jpg",
     "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "bonaotv.do@SD"
+    "tvg-id": "bonaotv.do@SD",
+    "country": "DO"
   },
   {
     "name": "Bonches Latinos TV (720p)",
@@ -969,7 +970,8 @@
     "logo": "https://i.imgur.com/twldaaC.png",
     "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "MaimonTVCanal3.do@SD"
+    "tvg-id": "MaimonTVCanal3.do@SD",
+    "country": "DO"
   },
   {
     "name": "MAKAO TV",
@@ -1956,7 +1958,8 @@
     "logo": "https://i.imgur.com/YjceEv5.png",
     "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Yunavision.do@SD"
+    "tvg-id": "Yunavision.do@SD",
+    "country": "DO"
   },
   {
     "name": "ZINC NOMBRE TV",
@@ -3441,13 +3444,6 @@
     "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyJrLatinAmerica.ar@North"
-  },
-  {
-    "name": "Disney Jr. Latin America North HD (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
-    "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "DisneyJrLatinAmerica.ar@NorthHD"
   },
   {
     "name": "Disney Jr. Latin America South (1080p)",
@@ -5625,13 +5621,6 @@
     "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "fmtv"
-  },
-  {
-    "name": "Galactica TV",
-    "logo": "https://i.imgur.com/byL1zCV.jpeg",
-    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "GalacticaTV.pe@SD"
   },
   {
     "name": "Genial TV (720p)",
