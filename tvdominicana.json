@@ -1962,14 +1962,6 @@
     "country": "DO"
   },
   {
-    "name": "ZINC NOMBRE TV",
-    "logo": "https://i.postimg.cc/B6dyZvt2/ZINC-NOMBRE.jpg",
-    "url": "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "zincnombretv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "13 TELESERIES",
     "logo": "https://i.postimg.cc/G2TsFy9D/13-TELESERIES.png",
     "url": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
@@ -8017,13 +8009,6 @@
     "tvg-id": "alcancetv"
   },
   {
-    "name": "Alt Media TV",
-    "logo": "https://i.imgur.com/YkOgWMc.png",
-    "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "AltMediaTV.py@SD"
-  },
-  {
     "name": "AMERICA TV",
     "logo": "https://i.postimg.cc/rsQ6XvVZ/AMERICA-TV.png",
     "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
@@ -13577,16 +13562,6 @@
     "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TeleFormula.mx@SD"
-  },
-  {
-    "name": "Teleguarico (1280p)",
-    "logo": "https://i.imgur.com/omZQfq0.jpeg",
-    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://teleguarico.com/"
-    },
-    "tvg-id": "Teleguarico.ve@SD"
   },
   {
     "name": "Teleislas (720p)",
