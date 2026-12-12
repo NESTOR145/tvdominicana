@@ -5720,6 +5720,13 @@
     "tvg-id": "fmtv"
   },
   {
+    "name": "Galactica TV",
+    "logo": "https://i.imgur.com/byL1zCV.jpeg",
+    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "GalacticaTV.pe@SD"
+  },
+  {
     "name": "Genial TV (720p)",
     "logo": "https://i.imgur.com/uBC8e96.png",
     "url": "https://v1.tustreaming.cl/genialtv/index.m3u8",
@@ -8133,6 +8140,13 @@
     "url": "http://138.121.15.230:9002/A&E/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "AELatinAmerica.us@Panregional"
+  },
+  {
+    "name": "AbejalesTV (720p)",
+    "logo": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
+    "url": "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AbejalesTV.ve@HD"
   },
   {
     "name": "ADA TV",
@@ -11395,6 +11409,13 @@
     "url": "https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CanaldelCongreso451.mx@SD"
+  },
+  {
+    "name": "Canal Donana (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/0WrKIxm.png",
+    "url": "https://secure5.todostreaming.es/live/division-alm.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalDonana.es@SD"
   },
   {
     "name": "Canal Dos (720p)",
