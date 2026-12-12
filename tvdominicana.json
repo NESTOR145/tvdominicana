@@ -1254,14 +1254,6 @@
     "country": "DO"
   },
   {
-    "name": "QUISQUEYA LA BELLA TV",
-    "logo": "https://i.postimg.cc/3wW6pNZd/QUISQUEYA-LA-BELLA-TV.jpg",
-    "url": "https://ss2.tvrdomi.com:1936/quisqueyalabella/quisqueyalabella/chunklist_w20117411.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyalabellatv.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "QUISQUEYA TV CANAL 17",
     "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
@@ -7576,13 +7568,6 @@
     "tvg-id": "LGDTelevision.ve@SD"
   },
   {
-    "name": "LLBN TV Latino (480p)",
-    "logo": "https://i.imgur.com/WsOfy19.png",
-    "url": "https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "LLBNTVLatino.us@SD"
-  },
-  {
     "name": "Luz Naciente TV",
     "logo": "https://i.imgur.com/GC2lubh.png",
     "url": "https://streeming.protoscr.com:3858/live/streeminglive.m3u8",
@@ -12421,13 +12406,6 @@
     "tvg-id": "LaComarcaTV.cl@SD"
   },
   {
-    "name": "La Exitosa TV Riberalta (720p)",
-    "logo": "https://i.imgur.com/LnF0zWB.png",
-    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "LaExitosaTVRiberalta.bo@SD"
-  },
-  {
     "name": "La Metro TV (1080p)",
     "logo": "https://i.imgur.com/0aoI5Zd.jpeg",
     "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8",
@@ -14603,16 +14581,6 @@
     "tvg-id": "TVC.ec@SD"
   },
   {
-    "name": "TVC Network (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/S1xiWB3.png",
-    "url": "https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75"
-    },
-    "tvg-id": "TVCNetwork.sv@SD"
-  },
-  {
     "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
@@ -14922,13 +14890,6 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
-  },
-  {
-    "name": "Villa Elisa Radio TV (1080p)",
-    "logo": "https://i.imgur.com/ryzCsvy.jpg",
-    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "group-title": "GENERAL",
-    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
