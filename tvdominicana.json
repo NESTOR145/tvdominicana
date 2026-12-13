@@ -1786,14 +1786,6 @@
     "country": "DO"
   },
   {
-    "name": "TV EXITOS",
-    "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
-    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "TV HISPANIC",
     "logo": "https://i.postimg.cc/rFBz7RKQ/TV-HISPANIC.jpg",
     "url": "https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8",
@@ -5498,13 +5490,6 @@
     "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "activatv"
-  },
-  {
-    "name": "Alcance FM PLAY TV",
-    "logo": "https://i.imgur.com/ymcWecA.png",
-    "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "AlcanceFMPLAYTV.py@SD"
   },
   {
     "name": "Allegro HD (1080p)",
@@ -12259,13 +12244,6 @@
     "tvg-id": "GuatusoTV.cr@SD"
   },
   {
-    "name": "Guayape TV",
-    "logo": "https://i.imgur.com/cteBdAJ.jpg",
-    "url": "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "GuayapeTV.hn@SD"
-  },
-  {
     "name": "Hechos Ecuador (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/koMQZNX.png",
     "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8",
@@ -13307,13 +13285,6 @@
     "url": "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RASDTV.eh@SD"
-  },
-  {
-    "name": "RB TV (1080p)",
-    "logo": "https://i.imgur.com/EMFAFX0.png",
-    "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RBTV.py@SD"
   },
   {
     "name": "RCN HD2 (1080p)",
