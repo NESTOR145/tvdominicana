@@ -4171,6 +4171,16 @@
     "tvg-id": "CGTNSpanish.cn@SD"
   },
   {
+    "name": "CNM Noticias (720p)",
+    "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",
+    "url": "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8",
+    "group-title": "NOTICIAS",
+    "headers": {
+      "Referer": "https://www.centraldenoticiasmadariaga.com"
+    },
+    "tvg-id": "CNMNoticias.ar@HD"
+  },
+  {
     "name": "CNN en Espanol (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",
     "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8",
@@ -6188,6 +6198,13 @@
     "tvg-id": "OndaValenciaTV.es@SD"
   },
   {
+    "name": "Optiradio FM (480i) [Not 24/7]",
+    "logo": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",
+    "url": "https://cdn.kift.live/live/optiradiotv/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "OptiradioFM.ve@SD"
+  },
+  {
     "name": "PalMundo FM (1080p)",
     "logo": "https://cdn.m3u.cl/logo/1803_PalMundo_FM.png",
     "url": "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8",
@@ -7537,6 +7554,13 @@
     "tvg-id": "JosueTV.sv@SD"
   },
   {
+    "name": "Jubilo TV (720p)",
+    "logo": "https://i.ibb.co/R4QSfYd/Ba073d3280959c5ba7d25d40052a7349.png",
+    "url": "http://173.249.60.54/hls/jubilotv.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "JubiloTV.gt@SD"
+  },
+  {
     "name": "Kerusso TV (720p)",
     "logo": "https://i.imgur.com/S79uof0.png",
     "url": "https://s.emisoras.tv:8081/kerussotv/index.m3u8",
@@ -8231,6 +8255,13 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "andestv"
+  },
+  {
+    "name": "Animal Planet Latin America HD (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+    "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AnimalPlanetLatinAmerica.us@HD"
   },
   {
     "name": "Archivos Forenses",
@@ -9621,6 +9652,13 @@
     "tvg-id": "Primired.ar@HD"
   },
   {
+    "name": "Productiva TV (720p)",
+    "logo": "https://i.imgur.com/KXHK7UP.png",
+    "url": "https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion",
+    "group-title": "VARIEDADES",
+    "tvg-id": "ProductivaTV.py@SD"
+  },
+  {
     "name": "PROMAR TV",
     "logo": "https://i.postimg.cc/K8WCkVWJ/PROMAR-TV.jpg",
     "url": "https://vcp.myplaytv.com/promar/promar/chunklist_w1618523790.m3u8",
@@ -10889,6 +10927,13 @@
     "tvg-id": "Canal15ElZamorano.sv@SD"
   },
   {
+    "name": "Canal 2 (El Salvador) (576p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Canal_2_TCS.png/960px-Canal_2_TCS.png",
+    "url": "http://186.33.57.100:8000/play/a1xe/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal2.sv@SD"
+  },
+  {
     "name": "Canal 2 Alpavision Neiva (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/Yv8XIGW.png",
     "url": "https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8",
@@ -11089,6 +11134,13 @@
     "url": "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal4ManchaCentro.es@SD"
+  },
+  {
+    "name": "Canal 4 Posadas (576p)",
+    "logo": "https://i.imgur.com/tElJr3e.png",
+    "url": "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal4Posadas.ar@SD"
   },
   {
     "name": "Canal 4 San Juan (576p)",
@@ -12637,6 +12689,16 @@
     "tvg-id": "MisionesCuatro.ar@SD"
   },
   {
+    "name": "Monumental TV (1080p)",
+    "logo": "https://i.imgur.com/kEcOYML.png",
+    "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://www.monumental.com.py/"
+    },
+    "tvg-id": "MonumentalTV.py@SD"
+  },
+  {
     "name": "Multicable TV Las Vegas (1080p)",
     "logo": "https://i.imgur.com/QYo1eVF.png",
     "url": "https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8",
@@ -13023,6 +13085,13 @@
     "tvg-id": "QollasuyoTV.pe@SD"
   },
   {
+    "name": "Quantum (1080p)",
+    "logo": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png",
+    "url": "https://cdn.kift.live/live/quantumtvla/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Quantum.sv@HD"
+  },
+  {
     "name": "RA Television (720p)",
     "logo": "https://i.imgur.com/dDg3jbh.jpeg",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
@@ -13336,6 +13405,13 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RegionTVCallao.pe@SD"
+  },
+  {
+    "name": "Regional TV Yaguaron (1080p)",
+    "logo": "https://i.imgur.com/iL5JnSy.jpeg",
+    "url": "https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RegionalTVYaguaron.py@SD"
   },
   {
     "name": "Republica TV (720p)",
@@ -14317,6 +14393,13 @@
     "url": "https://nimble.tuyapro.es/app/tv/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TuyaLaJandaTelevision.es@SD"
+  },
+  {
+    "name": "TV Aire",
+    "logo": "https://i.imgur.com/7gHFKPZ.png",
+    "url": "https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVAire.py@SD"
   },
   {
     "name": "TV Almassora (1080p)",
