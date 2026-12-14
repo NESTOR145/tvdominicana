@@ -1042,7 +1042,8 @@
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
     "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "MarlaVision.do@SD"
+    "tvg-id": "MarlaVision.do@SD",
+    "country": "DO"
   },
   {
     "name": "MEGA CINE TV",
@@ -1114,14 +1115,6 @@
     "url": "https://mlb.essastream.com:8081/mun2tv/index.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "mund2tv.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "MUSAVICION",
-    "logo": "https://i.postimg.cc/g2KxHcbT/MUSAVISION.jpg",
-    "url": "https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "musavicion.do@SD",
     "country": "DO"
   },
   {
@@ -7048,13 +7041,6 @@
     "tvg-id": "Asomavision.ec@SD"
   },
   {
-    "name": "Audaz TV (432p) [Not 24/7]",
-    "logo": "https://i.imgur.com/QtCgtZq.jpg",
-    "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "AudazTV.ve@SD"
-  },
-  {
     "name": "BAMOS TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/ntK4D64.png",
     "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
@@ -11079,13 +11065,6 @@
     "tvg-id": "Canal3LasHeras.ar@SD"
   },
   {
-    "name": "Canal 3 Pinamar",
-    "logo": "https://i.imgur.com/IABFaH1.png",
-    "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal3Pinamar.ar@SD"
-  },
-  {
     "name": "Canal 3 Tacural",
     "logo": "https://i.imgur.com/RKvSa52.jpeg",
     "url": "http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8",
@@ -11977,13 +11956,6 @@
     "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DecimaTV.cl@SD"
-  },
-  {
-    "name": "Despierta TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/hywjKNo.jpg",
-    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "DespiertaTV.mx@SD"
   },
   {
     "name": "Diez TV Las Villas (1080p)",
