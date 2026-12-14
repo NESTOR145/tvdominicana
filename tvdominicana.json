@@ -1038,6 +1038,13 @@
     "country": "DO"
   },
   {
+    "name": "Marla Vision (576p) [Not 24/7]",
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "MarlaVision.do@SD"
+  },
+  {
     "name": "MEGA CINE TV",
     "logo": "https://i.postimg.cc/PfCwk3Gd/MEGA-CINE-TV.png",
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
@@ -4355,6 +4362,13 @@
     "tvg-id": "M95TelevisionMarbella.es@SD"
   },
   {
+    "name": "Maya TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",
+    "url": "https://media.streambrothers.com:19360/8036/8036.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "MayaTV.hn@SD"
+  },
+  {
     "name": "Mega TV (Paraguay) (1080p)",
     "logo": "https://i.imgur.com/CaA7l86.png",
     "url": "https://www.desde-paraguay.com/mega.m3u8",
@@ -5364,9 +5378,9 @@
   {
     "name": "TNT Sports (Argentina)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-    "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
+    "url": "http://181.78.79.131:8000/play/a0mo",
     "group-title": "DEPORTES",
-    "tvg-id": "TNTSports.ar@HD"
+    "tvg-id": "TNTSports.ar@SD"
   },
   {
     "name": "TNT Sports Premium ArgentinaHD (1080p)",
@@ -7310,6 +7324,13 @@
     "tvg-id": "EbenezerTV.hn@SD"
   },
   {
+    "name": "EBN Television WIDP (1080p)",
+    "logo": "https://i.imgur.com/4OCptwT.png",
+    "url": "https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "EBNTelevision.pr@WIDP"
+  },
+  {
     "name": "Ecclesia COPE España",
     "logo": "https://graph.facebook.com/ecclesiacope/picture?width=200&height=200",
     "url": "https://cope-religion-video.flumotion.com/playlist.m3u8",
@@ -9224,6 +9245,13 @@
     "tvg-id": "LATV.us@SD"
   },
   {
+    "name": "LibelulaChile TV (720p)",
+    "logo": "https://libelulachile.cl/logoTV.png",
+    "url": "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "LibelulaChileTV.cl@HD"
+  },
+  {
     "name": "Lifetime Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
     "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
@@ -10066,9 +10094,9 @@
   {
     "name": "UNITEL",
     "logo": "https://i.postimg.cc/DwPWcRGP/UNITEL-TV.jpg",
-    "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8",
+    "url": "http://190.181.61.93:8000/play/1909/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "unitel"
+    "tvg-id": "Unitel.bo@SantaCruz"
   },
   {
     "name": "UNIVERS TV",
@@ -10240,7 +10268,7 @@
   {
     "name": "+tdp",
     "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
-    "url": "https://ztnr.rtve.es/ztnr/6712432.m3u8",
+    "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
     "group-title": "GENERAL"
   },
   {
@@ -10802,9 +10830,9 @@
   {
     "name": "Canal 1 (Colombia) (1080p)",
     "logo": "https://i.imgur.com/YFywPLC.png",
-    "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
+    "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal1.cr@SD"
+    "tvg-id": "Canal1.co@SD"
   },
   {
     "name": "Canal 1 Nuble (1080p)",
@@ -11161,6 +11189,13 @@
     "url": "https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal44.mx@SD"
+  },
+  {
+    "name": "Canal 45 Andujar (576p)",
+    "logo": "https://i.imgur.com/yEfSnGt.png",
+    "url": "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal45Andujar.es@SD"
   },
   {
     "name": "Canal 5 (Mexico) XET-TDT (1080p)",
@@ -11606,6 +11641,13 @@
     "url": "https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CanalTV3.co@SD"
+  },
+  {
+    "name": "CanalCosta Huelva (1080p)",
+    "logo": "https://i.imgur.com/ap4FmYb.png",
+    "url": "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalCostaHuelva.es@SD"
   },
   {
     "name": "Caracol HD2 (1080p)",
@@ -12440,6 +12482,13 @@
     "tvg-id": "LaComarcaTV.cl@SD"
   },
   {
+    "name": "La Exitosa TV Riberalta (720p)",
+    "logo": "https://i.imgur.com/LnF0zWB.png",
+    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "LaExitosaTVRiberalta.bo@SD"
+  },
+  {
     "name": "La Metro TV (1080p)",
     "logo": "https://i.imgur.com/0aoI5Zd.jpeg",
     "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8",
@@ -12803,7 +12852,7 @@
   {
     "name": "Nuestra Tele Internacional (1080p)",
     "logo": "https://i.imgur.com/JoGQqmP.png",
-    "url": "http://45.173.231.22:8000/play/a0cr/index.m3u8",
+    "url": "https://stream1.bitred.cl/nuestra-tele/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "NuestraTeleInternacional.co@SD"
   },
@@ -13521,6 +13570,13 @@
     "tvg-id": "SABCOVision.bo@SD"
   },
   {
+    "name": "Sal Television Cadiz",
+    "logo": "https://i.imgur.com/7ewYJ4Y.jpg",
+    "url": "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "SalTelevisionCadiz.es@SD"
+  },
+  {
     "name": "San Nicolas TV (720p)",
     "logo": "https://i.imgur.com/z94YCpH.png",
     "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8",
@@ -13856,11 +13912,28 @@
     "tvg-id": "TDtv.cr@SD"
   },
   {
+    "name": "TEF Eivissa i Formentera",
+    "logo": "https://i.imgur.com/WVVIDoA.png",
+    "url": "https://tef.servertv.online:3268/live/teflive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TEFEivissaiFormentera.es@SD"
+  },
+  {
     "name": "TELE 6 (1080p)",
     "logo": "https://i.imgur.com/p7tt72X.png",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TELE6.bo@SD"
+  },
+  {
+    "name": "Tele 7 Bizkaia (720p)",
+    "logo": "https://i.imgur.com/JcuV9ZE.png",
+    "url": "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    "tvg-id": "Tele7Bizkaia.es@SD"
   },
   {
     "name": "Tele Elx (1080p)",
@@ -13996,6 +14069,16 @@
     "tvg-id": "TeleFormula.mx@SD"
   },
   {
+    "name": "Teleguarico (1280p)",
+    "logo": "https://i.imgur.com/omZQfq0.jpeg",
+    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://teleguarico.com/"
+    },
+    "tvg-id": "Teleguarico.ve@SD"
+  },
+  {
     "name": "Teleislas (720p)",
     "logo": "https://i.imgur.com/aKHGRyk.png",
     "url": "http://190.61.47.54:8000/play/a015/index.m3u8",
@@ -14061,7 +14144,7 @@
   {
     "name": "Telemundo Internacional (1080p)",
     "logo": "https://i.imgur.com/j2O4ndp.png",
-    "url": "http://45.173.231.22:8000/play/a01h/index.m3u8",
+    "url": "http://138.121.15.230:9002/TELEMUNDO/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TelemundoInternacional.us@South"
   },
@@ -14154,6 +14237,13 @@
       "Referer": "http://www.televigo.com"
     },
     "tvg-id": "TeleVigo.es@SD"
+  },
+  {
+    "name": "Television Aranda de Duero (720p)",
+    "logo": "https://i.imgur.com/FwIIdKG.png",
+    "url": "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TelevisionArandadeDuero.es@SD"
   },
   {
     "name": "Television Canaria (1080p)",
