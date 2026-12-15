@@ -862,6 +862,13 @@
     "country": "DO"
   },
   {
+    "name": "JIMANI TV",
+    "logo": "https://i.postimg.cc/k4Mq5LsS/JIMANI-TV.jpg",
+    "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "jimanitv.do@SD"
+  },
+  {
     "name": "JPD TV [Not 24/7]",
     "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png",
     "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
@@ -892,6 +899,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "LaHoraTV.do@HD",
     "country": "DO"
+  },
+  {
+    "name": "LA REYNA TV",
+    "logo": "https://i.postimg.cc/6qWkhwzN/LA-REYNA-TV.jpg",
+    "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "lareynatv.do@SD"
   },
   {
     "name": "LA RUTA TV",
@@ -1168,9 +1182,9 @@
   {
     "name": "ONDA TV",
     "logo": "https://i.postimg.cc/dVvqX7Cn/ONDA-TV.png",
-    "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
+    "url": "https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ondatv.do@SD",
+    "tvg-id": "OndaTV.pe@SD",
     "country": "DO"
   },
   {
@@ -1784,6 +1798,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "TVCotuiCanal31.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "TV EXITOS",
+    "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "tvexitos.do@SD"
   },
   {
     "name": "TV HISPANIC",
@@ -2964,7 +2985,7 @@
   {
     "name": "Sony Movies Latin America (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
-    "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
+    "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "SonyMoviesLatinAmerica.us@SD"
   },
@@ -5750,6 +5771,13 @@
     "tvg-id": "HTV.us@Argentina"
   },
   {
+    "name": "Hype Radio TV (1080p)",
+    "logo": "https://i.imgur.com/yYAW34T.png",
+    "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "HypeRadioTV.cw@SD"
+  },
+  {
     "name": "Imagen FM 105.1 (720p) [Not 24/7]",
     "logo": "https://i.ibb.co/C9zjz9p/343159606-190989583743350-3489987129696505785-n.jpg",
     "url": "https://streaming.imagenfm105-1.com/hls/stream.m3u8",
@@ -7041,6 +7069,13 @@
     "tvg-id": "Asomavision.ec@SD"
   },
   {
+    "name": "Audaz TV (432p) [Not 24/7]",
+    "logo": "https://i.imgur.com/QtCgtZq.jpg",
+    "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "AudazTV.ve@SD"
+  },
+  {
     "name": "BAMOS TV (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/ntK4D64.png",
     "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8",
@@ -7753,6 +7788,13 @@
     "url": "https://www.streaming507.net:19360/videoradiohogar/videoradiohogar.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "RadioHogar.pa@SD"
+  },
+  {
+    "name": "Radio San Cristobal 88.7 FM",
+    "logo": "https://i.imgur.com/zaJhBdj.png",
+    "url": "https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "RadioSanCristobal887FM.py@SD"
   },
   {
     "name": "Radio Suyai TV (1080p)",
@@ -10296,11 +10338,25 @@
     "tvg-id": "7TV.es@Andalucia"
   },
   {
+    "name": "7TV Bahia",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "url": "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "7TV.es@Bahia"
+  },
+  {
     "name": "7TV Cordoba",
     "logo": "https://i.imgur.com/rnzMR9R.png",
     "url": "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "7TV.es@Cordoba"
+  },
+  {
+    "name": "7TV Costa Noroeste",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "url": "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "7TV.es@CostaNoroeste"
   },
   {
     "name": "7TV Jaen",
@@ -10329,6 +10385,13 @@
     "url": "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "7TV.es@Sevilla"
+  },
+  {
+    "name": "7TV Sierra",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "url": "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "7TV.es@Sierra"
   },
   {
     "name": "8 La Marina TV (576p)",
@@ -10816,9 +10879,9 @@
   {
     "name": "Canal 1 (Colombia) (1080p)",
     "logo": "https://i.imgur.com/YFywPLC.png",
-    "url": "http://190.109.2.92:8000/play/a010/index.m3u8",
+    "url": "https://vid.canal1cr.com:3424/multi_live/play_720.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal1.co@SD"
+    "tvg-id": "Canal1.cr@SD"
   },
   {
     "name": "Canal 1 Nuble (1080p)",
