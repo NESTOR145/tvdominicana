@@ -866,7 +866,8 @@
     "logo": "https://i.postimg.cc/k4Mq5LsS/JIMANI-TV.jpg",
     "url": "https://cloud2.streaminglivehd.com:1936/8246/8246/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "jimanitv.do@SD"
+    "tvg-id": "jimanitv.do@SD",
+    "country": "DO"
   },
   {
     "name": "JPD TV [Not 24/7]",
@@ -905,7 +906,8 @@
     "logo": "https://i.postimg.cc/6qWkhwzN/LA-REYNA-TV.jpg",
     "url": "https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "lareynatv.do@SD"
+    "tvg-id": "lareynatv.do@SD",
+    "country": "DO"
   },
   {
     "name": "LA RUTA TV",
@@ -1804,7 +1806,8 @@
     "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
     "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD"
+    "tvg-id": "tvexitos.do@SD",
+    "country": "DO"
   },
   {
     "name": "TV HISPANIC",
@@ -4073,13 +4076,6 @@
     "url": "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "Actualidad360.es@SD"
-  },
-  {
-    "name": "Acustik TV (720p)",
-    "logo": "https://i.imgur.com/dhiNIng.png",
-    "url": "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "AcustikTV.mx@SD"
   },
   {
     "name": "ADN 40",
@@ -7893,13 +7889,6 @@
     "tvg-id": "ShowVenTV.ve@SD"
   },
   {
-    "name": "Sion TV (1080p)",
-    "logo": "https://i.imgur.com/qeroYLq.png",
-    "url": "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "SionTV.ar@SD"
-  },
-  {
     "name": "Suyai TV (1080p)",
     "logo": "https://suyaitv.cl/wp-content/uploads/2024/10/ico_Suyai_TV_512.png",
     "url": "https://trun.suyaitv.cl/memfs/1255a743-cd41-40a8-86c4-d264ee16ebf3.m3u8",
@@ -8443,13 +8432,6 @@
     "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "canal7"
-  },
-  {
-    "name": "CANAL 7 TELEVALECIA",
-    "logo": "https://i.postimg.cc/nrfrP1BM/TELEVALENCIA.png",
-    "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "7televalencia"
   },
   {
     "name": "CANAL 8 ROSARIO",
