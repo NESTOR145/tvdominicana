@@ -2431,9 +2431,12 @@
   {
     "name": "HBO Xtreme Latin America",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",
-    "url": "http://181.78.61.202:8000/play/a02a",
+    "url": "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "HBOXtremeLatinAmerica.us@SD"
+    "tvg-id": "HBOXtremeLatinAmerica.us@SD",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+    }
   },
   {
     "name": "HORROR VISION",
@@ -3652,6 +3655,13 @@
     "tvg-id": "legokids"
   },
   {
+    "name": "Logos TV Kids (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/Kr3U3Ub.png",
+    "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "LogosTVKids.es@SD"
+  },
+  {
     "name": "MAX Anime (1080p)",
     "logo": "https://i.imgur.com/Oj3hEBh.jpg",
     "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
@@ -4043,6 +4053,13 @@
     "tvg-id": "324.TV"
   },
   {
+    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
+    "logo": "https://i.ibb.co/1fb5BtN/unnamed.png",
+    "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "4DmasNoticiasTV.py@SD"
+  },
+  {
     "name": "A24 (1080p)",
     "logo": "https://i.imgur.com/LnXQkIU.png",
     "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
@@ -4076,6 +4093,13 @@
     "url": "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "Actualidad360.es@SD"
+  },
+  {
+    "name": "Acustik TV (720p)",
+    "logo": "https://i.imgur.com/dhiNIng.png",
+    "url": "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "AcustikTV.mx@SD"
   },
   {
     "name": "ADN 40",
@@ -8339,6 +8363,13 @@
     "tvg-id": "BacanTeVeo.ec@SD"
   },
   {
+    "name": "Bolivia Punto TV (1080p)",
+    "logo": "https://i.imgur.com/8sQw9Aj.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "BoliviaPuntoTV.bo@SD"
+  },
+  {
     "name": "Buena TV (1080p)",
     "logo": "https://i.imgur.com/tsajuxi.png",
     "url": "https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8",
@@ -8435,6 +8466,13 @@
     "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "canal7"
+  },
+  {
+    "name": "CANAL 7 TELEVALECIA",
+    "logo": "https://i.postimg.cc/nrfrP1BM/TELEVALENCIA.png",
+    "url": "https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "7televalencia"
   },
   {
     "name": "CANAL 8 ROSARIO",
@@ -11104,6 +11142,13 @@
     "url": "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal3LasHeras.ar@SD"
+  },
+  {
+    "name": "Canal 3 Pinamar",
+    "logo": "https://i.imgur.com/IABFaH1.png",
+    "url": "http://intelincloud01.com.ar/hls/cn3/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal3Pinamar.ar@SD"
   },
   {
     "name": "Canal 3 Tacural",
