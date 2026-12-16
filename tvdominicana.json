@@ -13583,13 +13583,6 @@
     "tvg-id": "RTS.ec@SD"
   },
   {
-    "name": "RTV (Ecuador) (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/DzxGHRZ.png",
-    "url": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RTV.ec@SD"
-  },
-  {
     "name": "RTV Canal 57 (720p)",
     "logo": "https://i.imgur.com/tnOGWqL.png",
     "url": "https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8",
