@@ -1134,6 +1134,13 @@
     "country": "DO"
   },
   {
+    "name": "MUSAVICION",
+    "logo": "https://i.postimg.cc/g2KxHcbT/MUSAVISION.jpg",
+    "url": "https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "musavicion.do@SD"
+  },
+  {
     "name": "NAVARRETE TV",
     "logo": "https://i.postimg.cc/c4JSF9Df/NAVARRETE-TV.png",
     "url": "https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8",
@@ -11291,6 +11298,13 @@
     "tvg-id": "Canal5SantaFe.ar@SD"
   },
   {
+    "name": "Canal 5 TV Chepes",
+    "logo": "https://i.imgur.com/AzEqroq.png",
+    "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal5TVChepes.ar@SD"
+  },
+  {
     "name": "Canal 5 TV Cozumel (1080p)",
     "logo": "https://i.imgur.com/0nzNMuP.jpeg",
     "url": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
@@ -12342,6 +12356,13 @@
     "url": "https://5cf4a2c2512a2.streamlock.net/8176/8176/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "GuatusoTV.cr@SD"
+  },
+  {
+    "name": "Guayape TV",
+    "logo": "https://i.imgur.com/cteBdAJ.jpg",
+    "url": "https://tv.bitstreaming.net:8443/live/guayapetv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "GuayapeTV.hn@SD"
   },
   {
     "name": "Hechos Ecuador (1080p) [Not 24/7]",
@@ -14488,9 +14509,9 @@
   {
     "name": "Trece (Colombia) (1080p)",
     "logo": "https://i.imgur.com/jsuXXIg.png",
-    "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
+    "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Trece.es@SD"
+    "tvg-id": "Trece.co@SD"
   },
   {
     "name": "Trivu (1080p)",
