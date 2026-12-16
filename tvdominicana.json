@@ -2192,6 +2192,13 @@
     "tvg-id": "hbo2"
   },
   {
+    "name": "Cine.Ar (1080p)",
+    "logo": "https://i.imgur.com/Iozv4tT.png",
+    "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "CineAr.ar@SD"
+  },
+  {
     "name": "Cinecanal (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
     "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
@@ -4935,6 +4942,13 @@
     "tvg-id": "accdndeportes"
   },
   {
+    "name": "America Sports (1080p)",
+    "logo": "https://i.imgur.com/GOQ9zOI.png",
+    "url": "http://200.50.155.180:8010/play/a0h0d/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "AmericaSports.ar@SD"
+  },
+  {
     "name": "AS3 Sport TV (1080p)",
     "logo": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",
     "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
@@ -5751,6 +5765,16 @@
     "url": "https://v1.tustreaming.cl/genialtv/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "GenialTV.cl@SD"
+  },
+  {
+    "name": "HEi Now (1080p)",
+    "logo": "https://i.imgur.com/oMHiGRN.png",
+    "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+    "group-title": "MUSICA",
+    "headers": {
+      "Referer": "https://www.heinow.com.py/"
+    },
+    "tvg-id": "HEiNow.py@SD"
   },
   {
     "name": "HTV (720p)",
@@ -10768,6 +10792,13 @@
     "tvg-id": "Bolivision.bo@LaPaz"
   },
   {
+    "name": "Bolivision Santa Cruz (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png",
+    "url": "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Bolivision.bo@SantaCruz"
+  },
+  {
     "name": "Boricua TV (1080p)",
     "logo": "https://www.boricuatv.net/uploads/8/3/9/1/83918842/published/1468328426.png?1496069545",
     "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201284-1347630/playlist.m3u8",
@@ -11133,9 +11164,9 @@
   {
     "name": "Canal 4 (720p)",
     "logo": "https://i.imgur.com/5arZEgO.png",
-    "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
+    "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal4.cr@SD"
+    "tvg-id": "Canal4.uy@SD"
   },
   {
     "name": "Canal 4 Catalunya (1080p)",
@@ -13353,6 +13384,13 @@
     "tvg-id": "RASDTV.eh@SD"
   },
   {
+    "name": "RB TV (1080p)",
+    "logo": "https://i.imgur.com/EMFAFX0.png",
+    "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RBTV.py@SD"
+  },
+  {
     "name": "RCN HD2 (1080p)",
     "logo": "https://i.imgur.com/SrMPTfc.png",
     "url": "http://181.78.14.26:4000/play/a07m/index.m3u8",
@@ -14053,7 +14091,7 @@
   {
     "name": "Telefe (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
-    "url": "http://45.173.231.22:8000/play/a053/index.m3u8",
+    "url": "http://181.224.255.210:8001/play/a0q5",
     "group-title": "GENERAL",
     "tvg-id": "Telefe.ar@SD"
   },
@@ -14084,6 +14122,13 @@
     "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TeleFormula.mx@SD"
+  },
+  {
+    "name": "Teleganes (720p)",
+    "logo": "https://i.imgur.com/BXyplMX.png",
+    "url": "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Teleganes.es@SD"
   },
   {
     "name": "Teleguarico (1280p)",
@@ -14746,6 +14791,16 @@
     "tvg-id": "TVC.ec@SD"
   },
   {
+    "name": "TVC Network (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/S1xiWB3.png",
+    "url": "https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75"
+    },
+    "tvg-id": "TVCNetwork.sv@SD"
+  },
+  {
     "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
@@ -15093,6 +15148,13 @@
     "url": "https://live.obslivestream.com/vivatv/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "VivaTVYurimaguas.pe@SD"
+  },
+  {
+    "name": "Volver (1080p)",
+    "logo": "https://i.imgur.com/PYvSZMb.png",
+    "url": "http://200.50.155.180:8010/play/a0h0l/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Volver.ar@SD"
   },
   {
     "name": "VR Canal 21 Nasca (720p)",
