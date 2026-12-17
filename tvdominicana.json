@@ -1278,14 +1278,6 @@
     "country": "DO"
   },
   {
-    "name": "QUISQUEYA TV CANAL 17",
-    "logo": "https://i.postimg.cc/VNQ2PDF0/QUISQUEYA-TV.png",
-    "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "quisqueyatvcanal17.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "R Television [Not 24/7]",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
     "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
@@ -4195,17 +4187,6 @@
     "url": "http://181.78.211.244:8005/play/a09u/index.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "Cablenoticias.co@SD"
-  },
-  {
-    "name": "Canal Caribe (720p)",
-    "logo": "https://i.imgur.com/CV5Rz35.png",
-    "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "headers": {
-      "Referer": "https://teveo.cu/",
-      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-    },
-    "tvg-id": "CanalCaribe.cu@SD"
   },
   {
     "name": "Canal I (1080p)",
@@ -7405,13 +7386,6 @@
     "url": "https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "EbenezerTV.hn@SD"
-  },
-  {
-    "name": "EBN Television WIDP (1080p)",
-    "logo": "https://i.imgur.com/4OCptwT.png",
-    "url": "https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "EBNTelevision.pr@WIDP"
   },
   {
     "name": "Ecclesia COPE España",
@@ -13085,13 +13059,6 @@
     "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "PCTChannel27.us@SD"
-  },
-  {
-    "name": "PI MEDIA TV (1080p)",
-    "logo": "https://pimediatv.weebly.com/uploads/1/2/8/7/12877343/published/pigran.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "PIMEDIATV.bo@SD"
   },
   {
     "name": "Pichilemu TV (1080p)",
