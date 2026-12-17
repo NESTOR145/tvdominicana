@@ -4416,13 +4416,6 @@
     "tvg-id": "M95TelevisionMarbella.es@SD"
   },
   {
-    "name": "Maya TV",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png",
-    "url": "https://media.streambrothers.com:19360/8036/8036.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "MayaTV.hn@SD"
-  },
-  {
     "name": "Mega TV (Paraguay) (1080p)",
     "logo": "https://i.imgur.com/CaA7l86.png",
     "url": "https://www.desde-paraguay.com/mega.m3u8",
@@ -7517,13 +7510,6 @@
     "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "gospel"
-  },
-  {
-    "name": "Hamaika Telebista (1080p)",
-    "logo": "https://i.imgur.com/HR3G3Ie.png",
-    "url": "https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "HamaikaTelebista.es@SD"
   },
   {
     "name": "Holvoet TV (720p) [Not 24/7]",
