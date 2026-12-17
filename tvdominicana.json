@@ -2052,6 +2052,13 @@
     "tvg-id": "AneflixLive.us@HD"
   },
   {
+    "name": "Atreseries Internacional (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
+    "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "AtreseriesInternacional.es@SD"
+  },
+  {
     "name": "AURORA MEDIA FILMS",
     "logo": "https://i.postimg.cc/Jz9BHMCT/AURORA-MEDIA-FILMS.jpg",
     "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
@@ -2424,6 +2431,16 @@
     "headers": {
       "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
     }
+  },
+  {
+    "name": "HBO Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+    "url": "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+    },
+    "tvg-id": "HBOLatinAmerica.us@HD"
   },
   {
     "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
@@ -3059,6 +3076,13 @@
     "tvg-id": "StarzKidsFamily.us@East"
   },
   {
+    "name": "Starz West (720p)",
+    "logo": "https://i.imgur.com/N7oSm4d.png",
+    "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "Starz.us@West"
+  },
+  {
     "name": "Studio Universal Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
     "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
@@ -3595,6 +3619,13 @@
     "url": "http://38.87.224.19:2220/play/a03u/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "FMHKids.us@SD"
+  },
+  {
+    "name": "FunBox (1080p)",
+    "logo": "https://i.imgur.com/9MXM6jD.png",
+    "url": "http://186.148.196.100:8000/play/a00d",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "FunBox.cl@SD"
   },
   {
     "name": "GikTVMX (720p)",
