@@ -1138,7 +1138,8 @@
     "logo": "https://i.postimg.cc/g2KxHcbT/MUSAVISION.jpg",
     "url": "https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "musavicion.do@SD"
+    "tvg-id": "musavicion.do@SD",
+    "country": "DO"
   },
   {
     "name": "NAVARRETE TV",
@@ -9803,13 +9804,6 @@
     "tvg-id": "RadioOmegaTV.hn@SD"
   },
   {
-    "name": "Radio Yguazu TV (480p)",
-    "logo": "https://i.imgur.com/kVi0ICm.png",
-    "url": "https://live.enhdtv.com:8081/radioiguazutv/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "RadioYguazuTV.ar@SD"
-  },
-  {
     "name": "RCG TV",
     "logo": "https://i.postimg.cc/J7cw6pyz/RCG-TV.jpg",
     "url": "https://video1.getstreamhosting.com:1936/8172/8172/chunklist_w1513808412.m3u8",
@@ -12951,13 +12945,6 @@
     "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "NSTV.co@SD"
-  },
-  {
-    "name": "Nuestra Imagen TV (720p)",
-    "logo": "https://i.imgur.com/sknLXZI.jpeg",
-    "url": "https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "NuestraImagenTV.gt@SD"
   },
   {
     "name": "Nuestra Tele Internacional (1080p)",
