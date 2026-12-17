@@ -10226,7 +10226,7 @@
   {
     "name": "VENUS MEDIA PARAGUAY",
     "logo": "https://i.postimg.cc/9FRJTxmW/VENUS-MEDIA.jpg",
-    "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
+    "url": "https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "venusmedia"
   },
@@ -15145,6 +15145,13 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
+  },
+  {
+    "name": "Villa Elisa Radio TV (1080p)",
+    "logo": "https://i.imgur.com/ryzCsvy.jpg",
+    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
+    "group-title": "GENERAL",
+    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
