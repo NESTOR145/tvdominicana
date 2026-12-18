@@ -292,7 +292,7 @@
   {
     "name": "Chinola TV (480p)",
     "logo": "https://i.imgur.com/ybud4dI.png",
-    "url": "https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8",
+    "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "ChinolaTV.do@SD",
     "country": "DO"
@@ -328,6 +328,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "ahoratv35.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "AION TV",
+    "logo": "https://i.postimg.cc/j56tqtyt/ION-TV.jpg",
+    "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "aiontv.do@SD"
   },
   {
     "name": "ALEGRE TV",
@@ -650,6 +657,13 @@
     "country": "DO"
   },
   {
+    "name": "Ecos Canal 57 (1080p)",
+    "logo": "https://imgur.com/ccFwraQ.png",
+    "url": "https://live.obitv.com.do/canal57.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "EcosCanal57.do@HD"
+  },
+  {
     "name": "EL PUERTO TV",
     "logo": "https://i.postimg.cc/fybfmTrz/EL-PUERTO-TV.png",
     "url": "https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8",
@@ -830,6 +844,13 @@
     "country": "DO"
   },
   {
+    "name": "Hilando Fino TV (1080p)",
+    "logo": "https://i.imgur.com/E7ta6g8.png",
+    "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "HilandoFinoTV.do@SD"
+  },
+  {
     "name": "HTV Live (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/0WBsAin.png",
     "url": "https://stream1.28tv.online/HTVLiveCanal52/index.m3u8",
@@ -984,9 +1005,9 @@
   {
     "name": "LUZ DIVINA TV",
     "logo": "https://i.postimg.cc/bwjYwgK0/LUZ-DIVINA-TV.jpg",
-    "url": "https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8",
+    "url": "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "luzdivinatv.do@SD",
+    "tvg-id": "LuzDivinaTV.do@HD",
     "country": "DO"
   },
   {
@@ -1324,6 +1345,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "retromusicHD.do",
     "country": "DO"
+  },
+  {
+    "name": "RNN (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/12Z9qPw.png",
+    "url": "https://live.obitv.com.do/canal27.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "RNN.do@SD"
   },
   {
     "name": "ROMANA TV 42",
@@ -1754,6 +1782,13 @@
     "country": "DO"
   },
   {
+    "name": "Tora Canal 69 (1080p)",
+    "logo": "https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png",
+    "url": "https://streamtv.wnetwork.app/latoratv.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "ToraCanal69.do@HD"
+  },
+  {
     "name": "Tour Spot TV (1280p) [Not 24/7]",
     "logo": "https://imgur.com/khj869k.png",
     "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
@@ -2043,6 +2078,13 @@
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36"
     },
     "tvg-id": "AneflixLive.us@HD"
+  },
+  {
+    "name": "Atrescine (1080i)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",
+    "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "Atrescine.es@SD"
   },
   {
     "name": "Atreseries Internacional (1080i)",
@@ -3011,6 +3053,13 @@
     "url": "http://138.121.15.230:9002/SONY/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "SonyChannel.ar@SD"
+  },
+  {
+    "name": "Sony Channel Andes (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "url": "http://15.204.246.24:8080/SonyHD/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "SonyChannelAndes.us@SD"
   },
   {
     "name": "Sony Movies Latin America (720p)",
@@ -4040,6 +4089,13 @@
     "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "xtremacarton"
+  },
+  {
+    "name": "Yu-Gi-Oh! en espanol (1080p)",
+    "logo": "https://i.imgur.com/VH8RiHg.png",
+    "url": "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "YuGiOhenespanol.us@SD"
   },
   {
     "name": "ZOO MOO AUSTRALIA",
@@ -5113,7 +5169,7 @@
   {
     "name": "ESPN 6 Latin America (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
-    "url": "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
+    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
     "group-title": "DEPORTES",
     "headers": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
@@ -9258,7 +9314,7 @@
   {
     "name": "LANCELOT TV",
     "logo": "https://i.postimg.cc/zGn9ttHD/LANCELOT-TV.jpg",
-    "url": "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8",
+    "url": "https://live.lancelot.tv/directo/lancelot.television/1_2/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "lancelot"
   },
@@ -11450,6 +11506,13 @@
     "tvg-id": "Canal9BioBioTelevision.cl@SD"
   },
   {
+    "name": "Canal 9 Congreso de la Republica (576i)",
+    "logo": "https://i.imgur.com/gvS8mNy.png",
+    "url": "http://200.115.96.61:9090/play/a0l2/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal9CongresodelaRepublica.gt@SD"
+  },
+  {
     "name": "Canal 9 Cosespu",
     "logo": "https://i.imgur.com/w5e1d8k.png",
     "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
@@ -12783,6 +12846,13 @@
     "tvg-id": "MisionesCuatro.ar@SD"
   },
   {
+    "name": "MIXIA TV (720p)",
+    "logo": "https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png",
+    "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "MIXIATV.es@HD"
+  },
+  {
     "name": "Monumental TV (1080p)",
     "logo": "https://i.imgur.com/kEcOYML.png",
     "url": "https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion",
@@ -13614,6 +13684,13 @@
     "url": "https://ztnr.rtve.es/ztnr/17232941.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RTVE_PopUp2.TV"
+  },
+  {
+    "name": "RTVE Navidad (RTVE)",
+    "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
+    "url": "https://ztnr.rtve.es/ztnr/16838746.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RTVE_PopUp3.TV"
   },
   {
     "name": "Rumbo Minero TV (1080p)",
