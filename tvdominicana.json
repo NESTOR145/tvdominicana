@@ -4456,13 +4456,6 @@
     "tvg-id": "LatinaNoticias247.pe@SD"
   },
   {
-    "name": "Le Monde en 24h",
-    "logo": "https://i.imgur.com/2igwi7g.png",
-    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "LeMondeen24h.cd@SD"
-  },
-  {
     "name": "Lenca TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fc5IHSy.png",
     "url": "https://lencatelevision.com/hls/stream.m3u8",
@@ -8231,20 +8224,6 @@
     "tvg-id": "realities"
   },
   {
-    "name": "13E (720p)",
-    "logo": "https://i.imgur.com/utI1tJV.png",
-    "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "13E.cl@SD"
-  },
-  {
-    "name": "13P (720p)",
-    "logo": "https://i.imgur.com/R6D228s.png",
-    "url": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "13P.cl@SD"
-  },
-  {
     "name": "5Dias TV",
     "logo": "https://i.imgur.com/AX25tmv.png",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8",
@@ -8554,13 +8533,6 @@
     "url": "https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "Canal9Link.ar@SD"
-  },
-  {
-    "name": "Canal Chilote (720p)",
-    "logo": "https://i.imgur.com/mdYIKyt.png",
-    "url": "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "CanalChilote.cl@SD"
   },
   {
     "name": "Canal Guapa (1080p)",
@@ -9660,13 +9632,6 @@
     "tvg-id": "PlutoTVComediamadeinSpain.de@ES"
   },
   {
-    "name": "Pluto TV Comedias Romanticas",
-    "logo": "https://images.pluto.tv/channels/655b5d865812e80008843bd1/colorLogoPNG_1747044085522.png",
-    "url": "https://jmp2.uk/plu-655b5d865812e80008843bd1.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "PlutoTVComediasRomanticas.de@ES"
-  },
-  {
     "name": "Pluto TV Diseno",
     "logo": "https://images.pluto.tv/channels/64db2e0835425100080f2f5a/colorLogoPNG.png",
     "url": "https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8",
@@ -9996,13 +9961,6 @@
     "tvg-id": "telemundopr"
   },
   {
-    "name": "TeveColombia (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/vPwiJTw.png",
-    "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "TeveColombia.co@SD"
-  },
-  {
     "name": "Tevex (1080p)",
     "logo": "https://i.imgur.com/FnInQRd.png",
     "url": "https://v2.tustreaming.cl/tevex/index.m3u8",
@@ -10015,13 +9973,6 @@
     "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "thematv"
-  },
-  {
-    "name": "TLC Latin America (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "TLCLatinAmerica.us@Panregional"
   },
   {
     "name": "TMA",
@@ -12517,13 +12468,6 @@
     "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "IVC.ve@Venezuela"
-  },
-  {
-    "name": "IVC Panregional (1080p)",
-    "logo": "https://i.imgur.com/HyXYR2o.png",
-    "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "IVC.ve@Panregional"
   },
   {
     "name": "Justicia TV (Mexico) (720p)",
