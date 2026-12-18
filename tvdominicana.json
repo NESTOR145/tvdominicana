@@ -3649,7 +3649,7 @@
   {
     "name": "EnerGeek Retro HD",
     "logo": "https://pbs.twimg.com/profile_images/2088558300111556608/CrCydAjp_200x200.jpg",
-    "url": "https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=TDTCh4nnelsES",
+    "url": "https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=TDTCh4nnelsES",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "EnergeekRetro.TV"
   },
@@ -9302,9 +9302,9 @@
   {
     "name": "La Tele (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
-    "url": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+    "url": "http://190.93.224.42/LA-TELE/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "Latele.py@SD",
+    "tvg-id": "LaTele.pe@SD",
     "headers": {
       "Referer": "https://www.latele.com.py/en-vivo"
     }
