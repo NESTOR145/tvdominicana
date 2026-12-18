@@ -8420,13 +8420,6 @@
     "tvg-id": "BacanTeVeo.ec@SD"
   },
   {
-    "name": "Bolivia Punto TV (1080p)",
-    "logo": "https://i.imgur.com/8sQw9Aj.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "BoliviaPuntoTV.bo@SD"
-  },
-  {
     "name": "Buena TV (1080p)",
     "logo": "https://i.imgur.com/tsajuxi.png",
     "url": "https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8",
@@ -9963,13 +9956,6 @@
     "url": "https://video.telesafor.com/hls/video.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "telesafor"
-  },
-  {
-    "name": "Tele UV [Not 24/7]",
-    "logo": "https://i.imgur.com/8MdUH69.jpeg",
-    "url": "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "TeleUV.mx@SD"
   },
   {
     "name": "TELECOLOR HD",
