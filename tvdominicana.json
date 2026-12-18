@@ -334,7 +334,8 @@
     "logo": "https://i.postimg.cc/j56tqtyt/ION-TV.jpg",
     "url": "https://edge.essastream.com/aiontelevision/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "aiontv.do@SD"
+    "tvg-id": "aiontv.do@SD",
+    "country": "DO"
   },
   {
     "name": "ALEGRE TV",
@@ -661,7 +662,8 @@
     "logo": "https://imgur.com/ccFwraQ.png",
     "url": "https://live.obitv.com.do/canal57.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "EcosCanal57.do@HD"
+    "tvg-id": "EcosCanal57.do@HD",
+    "country": "DO"
   },
   {
     "name": "EL PUERTO TV",
@@ -848,7 +850,8 @@
     "logo": "https://i.imgur.com/E7ta6g8.png",
     "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "HilandoFinoTV.do@SD"
+    "tvg-id": "HilandoFinoTV.do@SD",
+    "country": "DO"
   },
   {
     "name": "HTV Live (1080p) [Not 24/7]",
@@ -1351,7 +1354,8 @@
     "logo": "https://i.imgur.com/12Z9qPw.png",
     "url": "https://live.obitv.com.do/canal27.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "RNN.do@SD"
+    "tvg-id": "RNN.do@SD",
+    "country": "DO"
   },
   {
     "name": "ROMANA TV 42",
@@ -1786,7 +1790,8 @@
     "logo": "https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png",
     "url": "https://streamtv.wnetwork.app/latoratv.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "ToraCanal69.do@HD"
+    "tvg-id": "ToraCanal69.do@HD",
+    "country": "DO"
   },
   {
     "name": "Tour Spot TV (1280p) [Not 24/7]",
@@ -9239,13 +9244,6 @@
     "tvg-id": "islita"
   },
   {
-    "name": "JUSTICIA TV PERU",
-    "logo": "https://i.postimg.cc/xTWm1sjv/JUSTICIA-TV.jpg",
-    "url": "http://190.93.224.42/JUSTICIA-TV/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "justiciatv"
-  },
-  {
     "name": "KANDELA TV",
     "logo": "https://i.postimg.cc/265RbYj0/KANDELA-TV.jpg",
     "url": "https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8",
@@ -11047,13 +11045,6 @@
     "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal14ValleAltoTelevision.bo@SD"
-  },
-  {
-    "name": "Canal 15 El Zamorano [Not 24/7]",
-    "logo": "https://i.imgur.com/op13ujg.png",
-    "url": "https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal15ElZamorano.sv@SD"
   },
   {
     "name": "Canal 2 (El Salvador) (576p)",
@@ -13085,13 +13076,6 @@
     "tvg-id": "OzonoTV.pe@SD"
   },
   {
-    "name": "Panche Television",
-    "logo": "https://i.imgur.com/BJVlOVA.jpeg",
-    "url": "https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "PancheTelevision.co@SD"
-  },
-  {
     "name": "Paraguay TV (1080p)",
     "logo": "https://i.imgur.com/TWnTZ3c.png",
     "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
@@ -13941,13 +13925,6 @@
     "tvg-id": "StudioPascoTV.pe@SD"
   },
   {
-    "name": "Sucremanta TV (1080p)",
-    "logo": "https://i.imgur.com/noN0Yhe.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "SucremantaTV.bo@SD"
-  },
-  {
     "name": "Sula TV (1080p)",
     "logo": "https://i.imgur.com/v90r5jS.png",
     "url": "https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8",
@@ -14570,13 +14547,6 @@
     "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Trece.co@SD"
-  },
-  {
-    "name": "Trivu (1080p)",
-    "logo": "https://i.imgur.com/QrUYjOS.png",
-    "url": "http://190.93.224.42/TRIVU-TV/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Trivu.pe@SD"
   },
   {
     "name": "TRT (Venezuela) (410p) [Not 24/7]",
