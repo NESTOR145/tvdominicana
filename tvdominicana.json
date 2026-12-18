@@ -636,9 +636,9 @@
   {
     "name": "DELTA TV",
     "logo": "https://i.postimg.cc/Pq3N06xb/DELTA-TV.png",
-    "url": "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
+    "url": "https://fox.hostlagarto.com:8081/deltatv50/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "DeltaTV.pe@SD",
+    "tvg-id": "deltatv.do@SD",
     "country": "DO"
   },
   {
@@ -4250,6 +4250,17 @@
     "tvg-id": "Cablenoticias.co@SD"
   },
   {
+    "name": "Canal Caribe (720p)",
+    "logo": "https://i.imgur.com/CV5Rz35.png",
+    "url": "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "headers": {
+      "Referer": "https://teveo.cu/",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "CanalCaribe.cu@SD"
+  },
+  {
     "name": "Canal I (1080p)",
     "logo": "https://i.imgur.com/vKfOavW.png",
     "url": "https://streaming.canal-i.com/canal-i/live/master.m3u8",
@@ -5598,6 +5609,13 @@
     "url": "https://streamtv.mediasector.es/hls/activatv/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "activatv"
+  },
+  {
+    "name": "Alcance FM PLAY TV",
+    "logo": "https://i.imgur.com/ymcWecA.png",
+    "url": "https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "AlcanceFMPLAYTV.py@SD"
   },
   {
     "name": "Allegro HD (1080p)",
@@ -8535,6 +8553,13 @@
     "tvg-id": "Canal9Link.ar@SD"
   },
   {
+    "name": "Canal Chilote (720p)",
+    "logo": "https://i.imgur.com/mdYIKyt.png",
+    "url": "https://videostream.chileservidores.com:8081/chiloe2/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "CanalChilote.cl@SD"
+  },
+  {
     "name": "Canal Guapa (1080p)",
     "logo": "https://canalguapa.tv/guapa-isologo.png",
     "url": "https://guapa-live.argosworkspace.com/guapa/index.m3u8",
@@ -9408,6 +9433,13 @@
     "tvg-id": "MasTalk.ve@SD"
   },
   {
+    "name": "Maxima TV",
+    "logo": "https://i.imgur.com/HMZRVL5.jpeg",
+    "url": "https://maximatv.net/hls/stream.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "MaximaTV.ve@SD"
+  },
+  {
     "name": "Maxivision TV (720p)",
     "logo": "https://i.imgur.com/UC8WrEN.jpg",
     "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
@@ -9973,6 +10005,13 @@
     "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "thematv"
+  },
+  {
+    "name": "TLC Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+    "url": "http://38.134.250.110:8000/play/a00n/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TLCLatinAmerica.us@Panregional"
   },
   {
     "name": "TMA",
