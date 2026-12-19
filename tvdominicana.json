@@ -5208,6 +5208,13 @@
     "tvg-id": "ESPN4LatinAmerica.us@South"
   },
   {
+    "name": "ESPN 5 Latin America (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png",
+    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "ESPN5LatinAmerica.us@South"
+  },
+  {
     "name": "ESPN 6 Latin America (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
     "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
@@ -14499,6 +14506,13 @@
     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TicaVision.cr@SD"
+  },
+  {
+    "name": "TIV Television (720p)",
+    "logo": "https://i.imgur.com/gsgXGEj.png",
+    "url": "https://videohd.live:19360/8008/8008.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TIVTelevision.ar@SD"
   },
   {
     "name": "TL Estrella (720p)",
