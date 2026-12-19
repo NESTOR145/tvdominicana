@@ -1078,14 +1078,6 @@
     "country": "DO"
   },
   {
-    "name": "Marla Vision (576p) [Not 24/7]",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
-    "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "MarlaVision.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "MEGA CINE TV",
     "logo": "https://i.postimg.cc/PfCwk3Gd/MEGA-CINE-TV.png",
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
@@ -1138,7 +1130,8 @@
     "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "MontonesTV.do@HD"
+    "tvg-id": "MontonesTV.do@HD",
+    "country": "DO"
   },
   {
     "name": "MORRO TV",
@@ -1369,7 +1362,8 @@
     "logo": "https://i.imgur.com/12Z9qPw.png",
     "url": "https://live.obitv.com.do/canal67.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "RNN.do@DOS"
+    "tvg-id": "RNN.do@DOS",
+    "country": "DO"
   },
   {
     "name": "ROMANA TV 42",
@@ -5707,13 +5701,6 @@
     "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "BuenisimaRadioTV.co@SD"
-  },
-  {
-    "name": "CADENA ELITE",
-    "logo": "https://i.postimg.cc/gkGSczxp/CADENA-ELITE.png",
-    "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "cadenaelite"
   },
   {
     "name": "Canal Womtv (720p)",
@@ -10449,13 +10436,6 @@
     "tvg-id": "7TV.es@Jaen"
   },
   {
-    "name": "7TV Jerez",
-    "logo": "https://i.imgur.com/rnzMR9R.png",
-    "url": "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "7TV.es@Jerez"
-  },
-  {
     "name": "7TV Malaga",
     "logo": "https://i.imgur.com/rnzMR9R.png",
     "url": "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8",
@@ -11358,13 +11338,6 @@
     "tvg-id": "Canal5SantaFe.ar@SD"
   },
   {
-    "name": "Canal 5 TV Chepes",
-    "logo": "https://i.imgur.com/AzEqroq.png",
-    "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal5TVChepes.ar@SD"
-  },
-  {
     "name": "Canal 5 TV Cozumel (1080p)",
     "logo": "https://i.imgur.com/0nzNMuP.jpeg",
     "url": "https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8",
@@ -11503,16 +11476,6 @@
     "url": "https://movil.ejeserver.com/live/canal8tv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Canal8TVPlus.co@SD"
-  },
-  {
-    "name": "Canal 8 Vision TV (1080p)",
-    "logo": "https://i.imgur.com/mKju6hk.png",
-    "url": "https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://www.visioncomunicaciones.com.py/"
-    },
-    "tvg-id": "Canal8VisionTV.py@SD"
   },
   {
     "name": "Canal 9 Bio-Bio Television (1080p) [Not 24/7]",
@@ -14497,13 +14460,6 @@
     "tvg-id": "TicaVision.cr@SD"
   },
   {
-    "name": "TIV Television (720p)",
-    "logo": "https://i.imgur.com/gsgXGEj.png",
-    "url": "https://videohd.live:19360/8008/8008.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TIVTelevision.ar@SD"
-  },
-  {
     "name": "TL Estrella (720p)",
     "logo": "",
     "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
@@ -14875,16 +14831,6 @@
     "tvg-id": "TVC.ec@SD"
   },
   {
-    "name": "TVC Network (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/S1xiWB3.png",
-    "url": "https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8",
-    "group-title": "GENERAL",
-    "headers": {
-      "Referer": "https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75"
-    },
-    "tvg-id": "TVCNetwork.sv@SD"
-  },
-  {
     "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
     "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
     "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
@@ -15215,13 +15161,6 @@
     "url": "http://45.170.130.224:8000/play/a025/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ViaX.cl@SD"
-  },
-  {
-    "name": "Villa Elisa Radio TV (1080p)",
-    "logo": "https://i.imgur.com/ryzCsvy.jpg",
-    "url": "https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion",
-    "group-title": "GENERAL",
-    "tvg-id": "VillaElisaRadioTV.py@SD"
   },
   {
     "name": "Villa Mantero TV",
