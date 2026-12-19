@@ -4139,6 +4139,17 @@
     "tvg-id": "zoomoo"
   },
   {
+    "name": "101tv Malaga (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/GzI3RC4.png",
+    "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "headers": {
+      "Referer": "https://player.instantvideocloud.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "101tvMalaga.es@SD"
+  },
+  {
     "name": "24 Horas (720p)",
     "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
     "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
@@ -5589,7 +5600,7 @@
   {
     "name": "Win+ Futbol (1080p)",
     "logo": "https://i.imgur.com/0UN87vB.png",
-    "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+    "url": "http://190.61.42.218:9000/play/a01s/index.m3u8",
     "group-title": "DEPORTES",
     "tvg-id": "WinPlusFutbol.co@SD"
   },
@@ -8051,6 +8062,26 @@
     "tvg-id": "TBNEspana.es@SD"
   },
   {
+    "name": "Tele Amiga (480p) [Not 24/7]",
+    "logo": "https://i.imgur.com/gBZFZNv.png",
+    "url": "https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    "tvg-id": "TeleAmiga.co@SD"
+  },
+  {
+    "name": "Tele Vid (1080p)",
+    "logo": "https://i.imgur.com/OZ4kiXP.png",
+    "url": "https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    "tvg-id": "TeleVid.co@SD"
+  },
+  {
     "name": "Television Consciente (1080p)",
     "logo": "https://i.imgur.com/6QVHKPw.png",
     "url": "https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8",
@@ -10015,6 +10046,13 @@
     "tvg-id": "telemundopr"
   },
   {
+    "name": "TeveColombia (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/vPwiJTw.png",
+    "url": "https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "TeveColombia.co@SD"
+  },
+  {
     "name": "Tevex (1080p)",
     "logo": "https://i.imgur.com/FnInQRd.png",
     "url": "https://v2.tustreaming.cl/tevex/index.m3u8",
@@ -10366,8 +10404,30 @@
   {
     "name": "+tdp",
     "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
-    "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
+    "url": "https://ztnr.rtve.es/ztnr/6712407.m3u8",
     "group-title": "GENERAL"
+  },
+  {
+    "name": "101tv Antequera (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/GzI3RC4.png",
+    "url": "https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://player.instantvideocloud.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "101tvAntequera.es@SD"
+  },
+  {
+    "name": "101tv Sevilla (720p) [Geo-blocked]",
+    "logo": "https://i.imgur.com/GzI3RC4.png",
+    "url": "https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://player.instantvideocloud.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "tvg-id": "101tvSevilla.es@SD"
   },
   {
     "name": "12tv (1080p)",
@@ -14129,6 +14189,16 @@
     "tvg-id": "Telecaribe.co@SD"
   },
   {
+    "name": "Telecaribe Plus (720p)",
+    "logo": "https://i.imgur.com/su7Y5bC.png",
+    "url": "https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    "tvg-id": "TelecaribePlus.co@SD"
+  },
+  {
     "name": "Teleceiba (1080p)",
     "logo": "https://i.imgur.com/oPSfsvy.png",
     "url": "http://45.238.141.222:8000/play/a0pf/index.m3u8",
@@ -14535,6 +14605,17 @@
     "url": "http://190.60.46.228:8888/play/a030/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Trece.co@SD"
+  },
+  {
+    "name": "Trivision 36 (720p)",
+    "logo": "https://i.imgur.com/aadWnIx.jpg",
+    "url": "https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=",
+    "group-title": "GENERAL",
+    "headers": {
+      "Referer": "https://player.instantvideocloud.net/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+    },
+    "tvg-id": "Trivision36.cr@SD"
   },
   {
     "name": "TRT (Venezuela) (410p) [Not 24/7]",
