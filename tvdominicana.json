@@ -358,7 +358,8 @@
     "logo": "https://imgur.com/QWR9SOH.png",
     "url": "https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "AtabalTV.do@HD"
+    "tvg-id": "AtabalTV.do@HD",
+    "country": "DO"
   },
   {
     "name": "AVIVAMIENTO TV",
@@ -1217,7 +1218,8 @@
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3801-294x165-FFFFFF.jpg",
     "url": "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "OxiTV.do@HD"
+    "tvg-id": "OxiTV.do@HD",
+    "country": "DO"
   },
   {
     "name": "PALMAR TV",
@@ -1648,7 +1650,8 @@
     "logo": "https://i.imgur.com/xhEAw7z.png",
     "url": "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "TelemediosCanal8.do@SD"
+    "tvg-id": "TelemediosCanal8.do@SD",
+    "country": "DO"
   },
   {
     "name": "Telemetro TV [Not 24/7]",
@@ -1852,14 +1855,6 @@
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
     "group-title": "DOMINICANOS",
     "tvg-id": "TVCotuiCanal31.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "TV EXITOS",
-    "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
-    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD",
     "country": "DO"
   },
   {
@@ -2637,13 +2632,6 @@
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36"
     },
     "tvg-id": "MegaExtrenoHD.us@HD"
-  },
-  {
-    "name": "Mega Ficcion (1080p)",
-    "logo": "https://i.imgur.com/aQdhJie.png",
-    "url": "http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "MegaFiccion.cl@SD"
   },
   {
     "name": "Memorias TV Film (1080p)",
@@ -4561,13 +4549,6 @@
     "tvg-id": "MegaTV.py@SD"
   },
   {
-    "name": "Meganoticias Ahora (1080p)",
-    "logo": "https://i.imgur.com/JCVEqTc.png",
-    "url": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "MeganoticiasAhora.cl@SD"
-  },
-  {
     "name": "Mercurio Noticias",
     "logo": "https://i.imgur.com/sfd87LX.png",
     "url": "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8",
@@ -5558,13 +5539,6 @@
     "tvg-id": "TigoSports.hn@SD"
   },
   {
-    "name": "TNT Sports (Argentina)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-    "url": "http://181.78.79.131:8000/play/a0mo",
-    "group-title": "DEPORTES",
-    "tvg-id": "TNTSports.ar@SD"
-  },
-  {
     "name": "TNT Sports Premium ArgentinaHD (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
     "url": "http://181.78.79.131:8000/play/a0q9",
@@ -5871,13 +5845,6 @@
     "url": "https://stream.farra.com.py/live/farra_low.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FarraPlay.py@SD"
-  },
-  {
-    "name": "FM Mundo (1080p)",
-    "logo": "https://i.imgur.com/1nNnYQO.png",
-    "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FMMundo.ec@SD"
   },
   {
     "name": "FM Plus TV (720p)",
@@ -7815,13 +7782,6 @@
     "tvg-id": "MasterVideo.pr@SD"
   },
   {
-    "name": "Mega 2 (1080p)",
-    "logo": "https://i.imgur.com/c1ME00r.png",
-    "url": "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "Mega2.cl@SD"
-  },
-  {
     "name": "Ministerio La Voz De Un Remanente TV",
     "logo": "https://new.opencaster.com/uploads/logos/logo_188_1754869413.png",
     "url": "https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8",
@@ -8090,13 +8050,6 @@
     "url": "https://5bf8041cb3fed.streamlock.net/Tevevida/Tevevida/.m3u8",
     "group-title": "RELIGION Y CULTURA",
     "tvg-id": "TeveVidaNetwork.us@SD"
-  },
-  {
-    "name": "TNE (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/8QbvXva.png",
-    "url": "https://v2.tustreaming.cl/tnetv/index.m3u8",
-    "group-title": "RELIGION Y CULTURA",
-    "tvg-id": "TNE.cl@SD"
   },
   {
     "name": "Triunfo 96.9 FM (360p)",
@@ -8661,13 +8614,6 @@
     "tvg-id": "CanelaTV.us@SD"
   },
   {
-    "name": "Canica TV (240p)",
-    "logo": "https://i.imgur.com/RuQDwTt.jpeg",
-    "url": "https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "CanicaTV.co@SD"
-  },
-  {
     "name": "CARAS TV",
     "logo": "https://i.postimg.cc/sf0XBLyK/CARAS-TV.jpg",
     "url": "https://unlimited1-us.dps.live/carastv/carastv.smil/carastv/livestream0/chunks.m3u8",
@@ -8872,13 +8818,6 @@
     "url": "http://168.196.127.137:6001/play/a097/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "DiscoveryWorld.us@LatinAmerica"
-  },
-  {
-    "name": "Distrito Comedia (1080p)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",
-    "url": "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "DistritoComedia.mx@SD"
   },
   {
     "name": "DISTRITO TV",
@@ -9332,13 +9271,6 @@
     "tvg-id": "LaNuestra.cl@SD"
   },
   {
-    "name": "La Nueva Radio TV 97.7 (1080p)",
-    "logo": "https://i.imgur.com/19FN4Lp.png",
-    "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "LaNuevaRadioTV977.ec@SD"
-  },
-  {
     "name": "La Potente Radio TV",
     "logo": "https://i.imgur.com/ti5Fg5D.png",
     "url": "https://latamvdo.com:3626/hybrid/play.m3u8",
@@ -9606,13 +9538,6 @@
     "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "nextv"
-  },
-  {
-    "name": "NG FEDERAL",
-    "logo": "https://i.postimg.cc/qR3MrhXS/NG-FEDERAL.jpg",
-    "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "ngfederal"
   },
   {
     "name": "NHK World Premium (720p)",
@@ -11373,13 +11298,6 @@
     "tvg-id": "Canal5.mx@XETTDT"
   },
   {
-    "name": "Canal 5 Del Pueblo [Not 24/7]",
-    "logo": "https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg",
-    "url": "https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal5DelPueblo.ar@SD"
-  },
-  {
     "name": "Canal 5 Puerto Montt (720p)",
     "logo": "https://i.imgur.com/pLobTRW.png",
     "url": "https://5ff3d9babae13.streamlock.net/aufymdjpjf/aufymdjpjf/playlist.m3u8",
@@ -11871,13 +11789,6 @@
     "tvg-id": "CEACOMTV.bo@SD"
   },
   {
-    "name": "Celta TV (240p)",
-    "logo": "https://i.imgur.com/rwoIF4w.png",
-    "url": "https://vivo.solumedia.com:19360/celta/celta.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "CeltaTV.ar@SD"
-  },
-  {
     "name": "Central TV (Chile) (720p)",
     "logo": "https://cdn.m3u.cl/logo/1706_Central_TV.png",
     "url": "https://freya.mivideo.pro/centraltv/video.m3u8",
@@ -12177,13 +12088,6 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DTV.pe@SD"
-  },
-  {
-    "name": "Eclipse TV (720p)",
-    "logo": "https://i.imgur.com/GiDD8xG.jpg",
-    "url": "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "EclipseTV.mx@SD"
   },
   {
     "name": "Eco TV (1080p)",
@@ -12582,13 +12486,6 @@
     "url": "https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "JusticiaTV.mx@SD"
-  },
-  {
-    "name": "Kalu TV (1080p)",
-    "logo": "https://i.imgur.com/MO4w3OT.jpeg",
-    "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "KaluTV.co@SD"
   },
   {
     "name": "La 1 (1080p) [Geo-blocked]",
@@ -13496,13 +13393,6 @@
     "url": "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RASDTV.eh@SD"
-  },
-  {
-    "name": "RB TV (1080p)",
-    "logo": "https://i.imgur.com/EMFAFX0.png",
-    "url": "https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RBTV.py@SD"
   },
   {
     "name": "RCN HD2 (1080p)",
