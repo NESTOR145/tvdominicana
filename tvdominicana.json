@@ -767,9 +767,9 @@
   {
     "name": "FRATA TV",
     "logo": "https://i.postimg.cc/XNH7rNTY/FRATA-TV.jpg",
-    "url": "https://vdopanel.jlahozconsulting.com:3706/live/fratalive.m3u8",
+    "url": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "fratatv.do@SD",
+    "tvg-id": "FRATATV.do@SD",
     "country": "DO"
   },
   {
@@ -6519,6 +6519,13 @@
     "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "RadioFantastica989FM.ec@SD"
+  },
+  {
+    "name": "Radio FM Mundo Quito (1080p)",
+    "logo": "https://i.imgur.com/1nNnYQO.png",
+    "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "RadioFMMundoQuito.ec@SD"
   },
   {
     "name": "Radio Ideal (720p) [Not 24/7]",
