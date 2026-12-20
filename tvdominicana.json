@@ -5840,13 +5840,6 @@
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
   },
   {
-    "name": "Farra Play (576p)",
-    "logo": "https://i.imgur.com/bXWzstH.png",
-    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "FarraPlay.py@SD"
-  },
-  {
     "name": "FM Plus TV (720p)",
     "logo": "https://i.imgur.com/1UokOyN.png",
     "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
@@ -10900,13 +10893,6 @@
     "tvg-id": "Cadena103TV.ar@SD"
   },
   {
-    "name": "California Medios TV (720p)",
-    "logo": "https://i.imgur.com/IDvpRNI.png",
-    "url": "https://s5.mexside.net:1936/medios/medios/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "CaliforniaMediosTV.mx@SD"
-  },
-  {
     "name": "CaliTV (1080p)",
     "logo": "https://i.imgur.com/2312Luq.png",
     "url": "https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8",
@@ -11710,13 +11696,6 @@
     "url": "https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CanalSurvisionAlerce.cl@SD"
-  },
-  {
-    "name": "Canal TRV (576p)",
-    "logo": "https://i.imgur.com/g5QKQ2E.png",
-    "url": "https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "CanalTRV.sv@SD"
   },
   {
     "name": "Canal TV3 (720p) [Not 24/7]",
@@ -13178,13 +13157,6 @@
     "tvg-id": "Quantum.sv@HD"
   },
   {
-    "name": "RA Television (720p)",
-    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RATelevision.bo@SD"
-  },
-  {
     "name": "Radio America TV (720p)",
     "logo": "https://i.imgur.com/8DXWU8z.png",
     "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
@@ -13267,13 +13239,6 @@
     "url": "https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RadioKollasuyo.bo@SD"
-  },
-  {
-    "name": "Radio Mega TV Amazonia (720p)",
-    "logo": "https://i.imgur.com/yzSNWZ3.png",
-    "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "RadioMegaTVAmazonia.bo@SD"
   },
   {
     "name": "Radio Nuble (720p)",
@@ -15226,13 +15191,6 @@
     "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "WataVision.ve@SD"
-  },
-  {
-    "name": "Wayra TV (720p)",
-    "logo": "https://i.imgur.com/eQLRVFp.png",
-    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "WayraTV.pe@SD"
   },
   {
     "name": "WeatherSpy (Mexico) (720p)",
