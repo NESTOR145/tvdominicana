@@ -2477,6 +2477,13 @@
     "tvg-id": "FilmexClasico.mx@SD"
   },
   {
+    "name": "FMH Movies (1080p)",
+    "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png",
+    "url": "http://45.186.254.75:8000/play/a07j/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "FMHMovies.us@SD"
+  },
+  {
     "name": "GARAVITO TV",
     "logo": "https://i.postimg.cc/3xhCFB6f/GARAVITO-TV.png",
     "url": "https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8",
@@ -5916,6 +5923,13 @@
     "tvg-id": "FabulosaEstereo1005FM.pa@SD"
   },
   {
+    "name": "Farra Play (576p)",
+    "logo": "https://i.imgur.com/bXWzstH.png",
+    "url": "https://stream.farra.com.py/live/farra_low.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "FarraPlay.py@SD"
+  },
+  {
     "name": "FM Plus TV (720p)",
     "logo": "https://i.imgur.com/1UokOyN.png",
     "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
@@ -8128,6 +8142,13 @@
     "tvg-id": "TeveVidaNetwork.us@SD"
   },
   {
+    "name": "TNE (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/8QbvXva.png",
+    "url": "https://v2.tustreaming.cl/tnetv/index.m3u8",
+    "group-title": "RELIGION Y CULTURA",
+    "tvg-id": "TNE.cl@SD"
+  },
+  {
     "name": "Triunfo 96.9 FM (360p)",
     "logo": "https://i.ibb.co/q0qt0h5/x-SCWAc-Jfp3.png",
     "url": "https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8",
@@ -8512,6 +8533,13 @@
     "tvg-id": "BacanTeVeo.ec@SD"
   },
   {
+    "name": "Bolivia Punto TV (1080p)",
+    "logo": "https://i.imgur.com/8sQw9Aj.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "BoliviaPuntoTV.bo@SD"
+  },
+  {
     "name": "Buena TV (1080p)",
     "logo": "https://i.imgur.com/tsajuxi.png",
     "url": "https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8",
@@ -8797,9 +8825,9 @@
   {
     "name": "COSMOS TV",
     "logo": "https://i.postimg.cc/P53M37qL/COSMOS-TV.jpg",
-    "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "CosmosTv.ar@SD"
+    "tvg-id": "cosmos"
   },
   {
     "name": "Crimen & Historia (720p)",
@@ -8925,6 +8953,13 @@
     "url": "https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?WebM3UCL",
     "group-title": "VARIEDADES",
     "tvg-id": "dodotv"
+  },
+  {
+    "name": "E! Latin America Andes (720p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png",
+    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "ELatinAmerica.us@Andes"
   },
   {
     "name": "E! Latin America Colombia (1080p)",
@@ -9635,6 +9670,13 @@
     "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "nextv"
+  },
+  {
+    "name": "NG FEDERAL",
+    "logo": "https://i.postimg.cc/qR3MrhXS/NG-FEDERAL.jpg",
+    "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "ngfederal"
   },
   {
     "name": "NHK World Premium (720p)",
@@ -11004,6 +11046,13 @@
     "tvg-id": "Cadena103TV.ar@SD"
   },
   {
+    "name": "California Medios TV (720p)",
+    "logo": "https://i.imgur.com/IDvpRNI.png",
+    "url": "https://s5.mexside.net:1936/medios/medios/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CaliforniaMediosTV.mx@SD"
+  },
+  {
     "name": "CaliTV (1080p)",
     "logo": "https://i.imgur.com/2312Luq.png",
     "url": "https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8",
@@ -11800,6 +11849,13 @@
     "url": "https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CanalSurvisionAlerce.cl@SD"
+  },
+  {
+    "name": "Canal TRV (576p)",
+    "logo": "https://i.imgur.com/g5QKQ2E.png",
+    "url": "https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CanalTRV.sv@SD"
   },
   {
     "name": "Canal TV3 (720p) [Not 24/7]",
@@ -13064,9 +13120,9 @@
   {
     "name": "Onda Cadiz (720p)",
     "logo": "https://i.imgur.com/sOBMnby.png",
-    "url": "https://ondacadiztv.es:30443/octv/24h/playlist.m3u8",
+    "url": "https://ondacadiztv.es:30443/octv/directo_multi/playlist.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "OndaCadiz.es@SD"
+    "tvg-id": "OndaCadiz.TV"
   },
   {
     "name": "ONDA DIGITAL (720p)",
@@ -13897,6 +13953,13 @@
     "tvg-id": "SonoOndaTV.ec@SD"
   },
   {
+    "name": "Sonovision (614p)",
+    "logo": "https://i.imgur.com/W5eOKif.png",
+    "url": "https://tv.miasonovision.ec/sonovision/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Sonovision.ec@SD"
+  },
+  {
     "name": "Soona TV",
     "logo": "https://i.imgur.com/Pk8zzTL.jpeg",
     "url": "https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8",
@@ -13951,6 +14014,13 @@
     "url": "https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "StudioPascoTV.pe@SD"
+  },
+  {
+    "name": "Sucremanta TV (1080p)",
+    "logo": "https://i.imgur.com/noN0Yhe.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "SucremantaTV.bo@SD"
   },
   {
     "name": "Sula TV (1080p)",
