@@ -4565,6 +4565,13 @@
     "tvg-id": "LatinaNoticias247.pe@SD"
   },
   {
+    "name": "Le Monde en 24h",
+    "logo": "https://i.imgur.com/2igwi7g.png",
+    "url": "https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "LeMondeen24h.cd@SD"
+  },
+  {
     "name": "Lenca TV (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fc5IHSy.png",
     "url": "https://lencatelevision.com/hls/stream.m3u8",
@@ -9471,6 +9478,13 @@
     "tvg-id": "limontv"
   },
   {
+    "name": "LOGOS TV",
+    "logo": "https://i.postimg.cc/RV6xJryx/LOGOS-TV.jpg",
+    "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "logostv"
+  },
+  {
     "name": "Love Nature (1080p)",
     "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
     "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
@@ -9697,9 +9711,9 @@
   {
     "name": "OASIS TV",
     "logo": "https://i.postimg.cc/G3sn5NxV/OASIS-TV.png",
-    "url": "https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8",
+    "url": "https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "OasisTV.py@SD"
+    "tvg-id": "oasistv"
   },
   {
     "name": "OROMAR TV",
@@ -11607,6 +11621,13 @@
     "tvg-id": "Canal9CongresodelaRepublica.gt@SD"
   },
   {
+    "name": "Canal 9 Cosespu",
+    "logo": "https://i.imgur.com/w5e1d8k.png",
+    "url": "https://video2.lhdserver.es/canal9cosespu/live.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Canal9Cosespu.co@SD"
+  },
+  {
     "name": "Canal 9 Resistencia (720p)",
     "logo": "https://i.imgur.com/xqgRFpC.png",
     "url": "http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8",
@@ -12245,6 +12266,13 @@
     "tvg-id": "DTV.pe@SD"
   },
   {
+    "name": "Eclipse TV (720p)",
+    "logo": "https://i.imgur.com/GiDD8xG.jpg",
+    "url": "https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "EclipseTV.mx@SD"
+  },
+  {
     "name": "Eco TV (1080p)",
     "logo": "https://i.imgur.com/V2ldYVd.jpg",
     "url": "https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8",
@@ -12643,6 +12671,13 @@
     "tvg-id": "JusticiaTV.mx@SD"
   },
   {
+    "name": "Kalu TV (1080p)",
+    "logo": "https://i.imgur.com/MO4w3OT.jpeg",
+    "url": "https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "KaluTV.co@SD"
+  },
+  {
     "name": "La 1 (1080p) [Geo-blocked]",
     "logo": "https://i.ibb.co/MxJNPHsn/La-1.png",
     "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
@@ -12985,6 +13020,13 @@
       "Referer": "https://multicablemas.com/"
     },
     "tvg-id": "MulticableTVSanAntonio.hn@SD"
+  },
+  {
+    "name": "Multivision Canal 3 (720p) [Not 24/7]",
+    "logo": "https://i.imgur.com/6bdj2BV.jpg",
+    "url": "https://stream.digitalgt.com:3136/live/multivisionlive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "MultivisionCanal3.gt@SD"
   },
   {
     "name": "Mundos Lacustres TV (720p)",
