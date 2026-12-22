@@ -2521,9 +2521,9 @@
   {
     "name": "HBO Family Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8",
+    "url": "http://45.171.64.30:6060/play/a00k/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "HBOFamilyLatinAmerica.us@HD",
+    "tvg-id": "HBOFamilyLatinAmerica.us@SD",
     "headers": {
       "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
     }
@@ -2531,12 +2531,12 @@
   {
     "name": "HBO Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-    "url": "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8",
+    "url": "https://streaming.onnethn.com/HBO/playlist.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "headers": {
-      "User-Agent": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
     },
-    "tvg-id": "HBOLatinAmerica.us@HD"
+    "tvg-id": "HBOLatinAmerica.us@SD"
   },
   {
     "name": "HBO Pop Latin America (1080p) [Geo-blocked]",
@@ -3111,9 +3111,9 @@
   {
     "name": "Sony Channel Andes (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-    "url": "https://cdnbarinas.tvzamora.com/sony/index.m3u8",
+    "url": "http://15.204.246.24:8080/SonyHD/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "SonyChannelAndes.us@HD"
+    "tvg-id": "SonyChannelAndes.us@SD"
   },
   {
     "name": "Sony Movies Latin America (720p)",
@@ -3684,7 +3684,7 @@
   {
     "name": "Disney Junior (United States) (720p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
+    "url": "http://212.5.144.156/disneyjr/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyJunior.us@East"
   },
@@ -5935,6 +5935,13 @@
     "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "fmtv"
+  },
+  {
+    "name": "Galactica TV",
+    "logo": "https://i.imgur.com/byL1zCV.jpeg",
+    "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "GalacticaTV.pe@SD"
   },
   {
     "name": "Genial TV (720p)",
@@ -9716,9 +9723,9 @@
   {
     "name": "Pasiones Latin America (1080p)",
     "logo": "https://i.imgur.com/VGnbWjO.png",
-    "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
+    "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "PasionesLatinAmerica.us@HD"
+    "tvg-id": "PasionesLatinAmerica.us@SD"
   },
   {
     "name": "Platzi TV (1080p)",
@@ -9978,6 +9985,13 @@
     "url": "http://tiquiciatv.com:1935/stv/web/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "sarapiquitv"
+  },
+  {
+    "name": "SAS TV (720p)",
+    "logo": "https://i.imgur.com/VShjB3o.png",
+    "url": "https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "SASTV.gt@SD"
   },
   {
     "name": "Smithsonian Channel Pluto TV LatAm",
@@ -10540,6 +10554,13 @@
     "url": "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "7TV.es@Jaen"
+  },
+  {
+    "name": "7TV Jerez",
+    "logo": "https://i.imgur.com/rnzMR9R.png",
+    "url": "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "7TV.es@Jerez"
   },
   {
     "name": "7TV Malaga",
@@ -11881,7 +11902,7 @@
   {
     "name": "Casma TV (720p)",
     "logo": "https://i.imgur.com/42aE0nm.jpeg",
-    "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8",
+    "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "CasmaTV.pe@SD"
   },
@@ -13317,6 +13338,13 @@
     "tvg-id": "Quantum.sv@HD"
   },
   {
+    "name": "RA Television (720p)",
+    "logo": "https://i.imgur.com/dDg3jbh.jpeg",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RATelevision.bo@SD"
+  },
+  {
     "name": "Radio America TV (720p)",
     "logo": "https://i.imgur.com/8DXWU8z.png",
     "url": "https://v2.tustreaming.cl/americamovil/index.m3u8",
@@ -13378,6 +13406,13 @@
     "url": "https://v2.tustreaming.cl/fantasiatv/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RadioFantasiaTV.cl@SD"
+  },
+  {
+    "name": "Radio Frecuencia Uno (720p)",
+    "logo": "https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png",
+    "url": "https://v1.tustreaming.cl/frecuencia1tv/index.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RadioFrecuenciaUno.cl@SD"
   },
   {
     "name": "Radio Guaira TV",
@@ -14983,6 +15018,13 @@
     "tvg-id": "TVGEInternacional.gq@SD"
   },
   {
+    "name": "TVM para ti (1080p)",
+    "logo": "https://intervenhosting.net/imagenes/tvmparati.jpg",
+    "url": "https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVMparati.ve@SD"
+  },
+  {
     "name": "TVN 14 (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/1aNEo6U.png",
     "url": "http://tvn.obix.tv:1935/TVN/CH14.stream_720p/playlist.m3u8",
@@ -15386,6 +15428,13 @@
     "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "WataVision.ve@SD"
+  },
+  {
+    "name": "Wayra TV (720p)",
+    "logo": "https://i.imgur.com/eQLRVFp.png",
+    "url": "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "WayraTV.pe@SD"
   },
   {
     "name": "WeatherSpy (Mexico) (720p)",
