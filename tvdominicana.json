@@ -1866,7 +1866,8 @@
     "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
     "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "tvexitos.do@SD"
+    "tvg-id": "tvexitos.do@SD",
+    "country": "DO"
   },
   {
     "name": "TV HISPANIC",
@@ -14189,13 +14190,6 @@
     "url": "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Teleamazonas.ec@Quito"
-  },
-  {
-    "name": "TeleAndes (720p)",
-    "logo": "https://i.imgur.com/0kZrwD3.png",
-    "url": "https://eu1.servers10.com:8081/teleandes/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TeleAndes.co@SD"
   },
   {
     "name": "Teleangol (720p)",
