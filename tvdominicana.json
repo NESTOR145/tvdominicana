@@ -1636,9 +1636,9 @@
   {
     "name": "Telefuturo (Dominican Republic) (480p) [Not 24/7]",
     "logo": "https://i.imgur.com/QpnctoU.png",
-    "url": "https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8",
+    "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "Telefuturo.do@SD",
+    "tvg-id": "Telefuturo.py@SD",
     "country": "DO"
   },
   {
@@ -1860,6 +1860,13 @@
     "group-title": "DOMINICANOS",
     "tvg-id": "TVCotuiCanal31.do@SD",
     "country": "DO"
+  },
+  {
+    "name": "TV EXITOS",
+    "logo": "https://i.postimg.cc/Jz7yHpT7/TV-EXITOS.jpg",
+    "url": "https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "tvexitos.do@SD"
   },
   {
     "name": "TV HISPANIC",
@@ -2559,7 +2566,7 @@
   {
     "name": "Lifetime Movies (1080p)",
     "logo": "https://i.imgur.com/BWmqYTO.png",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0",
+    "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "LifetimeMovies.us@East"
   },
@@ -3675,7 +3682,7 @@
   {
     "name": "Disney XD (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyXD.us@East"
   },
@@ -5926,6 +5933,16 @@
     "url": "https://v1.tustreaming.cl/genialtv/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "GenialTV.cl@SD"
+  },
+  {
+    "name": "HEi Now (1080p)",
+    "logo": "https://i.imgur.com/oMHiGRN.png",
+    "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
+    "group-title": "MUSICA",
+    "headers": {
+      "Referer": "https://www.heinow.com.py/"
+    },
+    "tvg-id": "HEiNow.py@SD"
   },
   {
     "name": "HTV (720p)",
@@ -9539,9 +9556,9 @@
   {
     "name": "Metro TV (Argentina) (720p)",
     "logo": "https://i.imgur.com/7f7M7zl.png",
-    "url": "https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8",
+    "url": "https://s.emisoras.tv:8081/metrotv/index.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "MetroTV.ar@SD"
+    "tvg-id": "MetroTV.hn@SD"
   },
   {
     "name": "MEXIQUENSE TV",
@@ -11332,9 +11349,9 @@
   {
     "name": "Canal 4 (720p)",
     "logo": "https://i.imgur.com/5arZEgO.png",
-    "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+    "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal4.uy@SD"
+    "tvg-id": "Canal4.cr@SD"
   },
   {
     "name": "Canal 4 Catalunya (1080p)",
@@ -12183,6 +12200,13 @@
     "url": "https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "DecimaTV.cl@SD"
+  },
+  {
+    "name": "Despierta TV (1080p) [Not 24/7]",
+    "logo": "https://i.imgur.com/hywjKNo.jpg",
+    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "DespiertaTV.mx@SD"
   },
   {
     "name": "Diez TV Las Villas (1080p)",
