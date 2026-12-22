@@ -1290,22 +1290,6 @@
     "country": "DO"
   },
   {
-    "name": "PUNTO TV CANAL 40",
-    "logo": "https://i.postimg.cc/j5Jk2RK1/PUNTO-TV.png",
-    "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/chunklist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "puntotvcanal40.do@SD",
-    "country": "DO"
-  },
-  {
-    "name": "Punto TV Digital 40 (360p) [Geo-blocked]",
-    "logo": "https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png",
-    "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "PuntoTVDigital40.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "QUISQUEYA LA BELLA TV",
     "logo": "https://i.postimg.cc/3wW6pNZd/QUISQUEYA-LA-BELLA-TV.jpg",
     "url": "https://ss2.tvrdomi.com:1936/quisqueyalabella/quisqueyalabella/chunklist_w20117411.m3u8",
@@ -2146,13 +2130,6 @@
     "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
     "group-title": "PELICULAS Y SERIES",
     "tvg-id": "AtreseriesInternacional.es@SD"
-  },
-  {
-    "name": "AURORA MEDIA FILMS",
-    "logo": "https://i.postimg.cc/Jz9BHMCT/AURORA-MEDIA-FILMS.jpg",
-    "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
-    "group-title": "PELICULAS Y SERIES",
-    "tvg-id": "auroramflive"
   },
   {
     "name": "AVI Rewind (1080p)",
@@ -11416,13 +11393,6 @@
     "tvg-id": "Canal4Teleaire.ar@SD"
   },
   {
-    "name": "Canal 4 Tenerife",
-    "logo": "https://i.imgur.com/Egymir4.png",
-    "url": "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "Canal4Tenerife.es@Main"
-  },
-  {
     "name": "Canal 4 Villa Dolores",
     "logo": "https://i.imgur.com/ZKSnGfw.png",
     "url": "https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8",
@@ -12990,13 +12960,6 @@
       "Referer": "https://multicablemas.com/"
     },
     "tvg-id": "MulticableTVSanAntonio.hn@SD"
-  },
-  {
-    "name": "Multivision Canal 3 (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/6bdj2BV.jpg",
-    "url": "https://stream.digitalgt.com:3136/live/multivisionlive.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "MultivisionCanal3.gt@SD"
   },
   {
     "name": "Mundos Lacustres TV (720p)",
@@ -14592,13 +14555,6 @@
     "url": "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TicaVision.cr@SD"
-  },
-  {
-    "name": "TIV Television (720p)",
-    "logo": "https://i.imgur.com/gsgXGEj.png",
-    "url": "https://videohd.live:19360/8008/8008.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TIVTelevision.ar@SD"
   },
   {
     "name": "TL Estrella (720p)",
