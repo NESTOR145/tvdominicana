@@ -3669,7 +3669,7 @@
   {
     "name": "Disney Junior (United States) (720p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
-    "url": "http://212.5.144.156/disneyjr/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "DisneyJunior.us@East"
   },
@@ -4023,6 +4023,13 @@
     "url": "https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "PlutoTVTeen.de@ES"
+  },
+  {
+    "name": "REINO INFANTIL",
+    "logo": "https://i.postimg.cc/DyCXTctS/REINO-INFANTIL.jpg",
+    "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "rinfantil"
   },
   {
     "name": "Rugrats (United States)",
@@ -4918,6 +4925,13 @@
     "tvg-id": "Unicanal.py@SD"
   },
   {
+    "name": "UNION TV",
+    "logo": "https://i.postimg.cc/d0v8HF9r/UNION-TV.png",
+    "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
+    "group-title": "NOTICIAS",
+    "tvg-id": "uniontv"
+  },
+  {
     "name": "VIVE TV (1080p)",
     "logo": "https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png",
     "url": "https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8",
@@ -5777,6 +5791,13 @@
     "url": "https://canal.mediaserver.com.co/live/buenisimatv.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "BuenisimaRadioTV.co@SD"
+  },
+  {
+    "name": "CADENA ELITE",
+    "logo": "https://i.postimg.cc/gkGSczxp/CADENA-ELITE.png",
+    "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "cadenaelite"
   },
   {
     "name": "Canal Womtv (720p)",
@@ -9674,6 +9695,13 @@
     "tvg-id": "NortenaTv.ve@HD"
   },
   {
+    "name": "Nova (Spain) (1080p)",
+    "logo": "https://i.imgur.com/Vx1F4o5.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "Nova.es@SD"
+  },
+  {
     "name": "NowMedia Television Spanish (1080p)",
     "logo": "https://i.imgur.com/8m8gy0n.png",
     "url": "https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8",
@@ -10445,7 +10473,7 @@
   {
     "name": "+tdp",
     "logo": "https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200",
-    "url": "https://ztnr.rtve.es/ztnr/6712411.m3u8",
+    "url": "https://ztnr.rtve.es/ztnr/6712432.m3u8",
     "group-title": "GENERAL"
   },
   {
@@ -11916,6 +11944,13 @@
     "tvg-id": "CEACOMTV.bo@SD"
   },
   {
+    "name": "Celta TV (240p)",
+    "logo": "https://i.imgur.com/rwoIF4w.png",
+    "url": "https://vivo.solumedia.com:19360/celta/celta.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "CeltaTV.ar@SD"
+  },
+  {
     "name": "Central TV (Chile) (720p)",
     "logo": "https://cdn.m3u.cl/logo/1706_Central_TV.png",
     "url": "https://freya.mivideo.pro/centraltv/video.m3u8",
@@ -12713,6 +12748,13 @@
     "tvg-id": "LaComarcaTV.cl@SD"
   },
   {
+    "name": "La Exitosa TV Riberalta (720p)",
+    "logo": "https://i.imgur.com/LnF0zWB.png",
+    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "LaExitosaTVRiberalta.bo@SD"
+  },
+  {
     "name": "La Metro TV (1080p)",
     "logo": "https://i.imgur.com/0aoI5Zd.jpeg",
     "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/metropolitanatv/metropolitanatv.smil/playlist.m3u8",
@@ -13209,6 +13251,13 @@
     "url": "https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "PCTChannel26.us@SD"
+  },
+  {
+    "name": "PCT Channel 27 (720p)",
+    "logo": "https://i.imgur.com/b0ufMkd.png",
+    "url": "https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "PCTChannel27.us@SD"
   },
   {
     "name": "Pichilemu TV (1080p)",
@@ -14826,9 +14875,9 @@
   {
     "name": "TV MAX (720p)",
     "logo": "https://i.imgur.com/JFBpDJ1.jpeg",
-    "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
+    "url": "https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "TVMax.pa@SD"
+    "tvg-id": "TVMAX.pe@SD"
   },
   {
     "name": "TV Migrante (720p)",
@@ -15070,6 +15119,13 @@
     "url": "https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVR.cl@SD"
+  },
+  {
+    "name": "TVR La Rioja (360p) [Not 24/7]",
+    "logo": "https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png",
+    "url": "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "TVRLaRioja.es@SD"
   },
   {
     "name": "TVU (1080p)",
