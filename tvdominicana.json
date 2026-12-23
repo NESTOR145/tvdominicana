@@ -2140,6 +2140,13 @@
     "tvg-id": "AtreseriesInternacional.es@SD"
   },
   {
+    "name": "AURORA MEDIA FILMS",
+    "logo": "https://i.postimg.cc/Jz9BHMCT/AURORA-MEDIA-FILMS.jpg",
+    "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "auroramflive"
+  },
+  {
     "name": "AVI Rewind (1080p)",
     "logo": "https://zplay.cl/LogosV2/AVIREWINDS_NEW.png",
     "url": "http://45.70.201.81:8000/play/a010/index.m3u8",
@@ -13576,6 +13583,13 @@
     "url": "http://204.199.3.2/.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Radiocanal.ar@SD"
+  },
+  {
+    "name": "Radiotele (352p)",
+    "logo": "https://i.imgur.com/XpcCZvu.png",
+    "url": "http://linkrt.ddns.net:8080/hls/rtmorelia_MID.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "Radiotele.mx@SD"
   },
   {
     "name": "RadioTV Oriente (720p)",
