@@ -13183,13 +13183,6 @@
     "tvg-id": "OndaMadrid.es@SD"
   },
   {
-    "name": "Onza TV (1080p)",
-    "logo": "https://i.imgur.com/usrP6T2.png",
-    "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "OnzaTV.ve@SD"
-  },
-  {
     "name": "Osorno TV (1080p)",
     "logo": "https://i.imgur.com/0ELjva6.png",
     "url": "https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8",
@@ -14267,13 +14260,6 @@
     "url": "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "Telebolivar.co@SD"
-  },
-  {
-    "name": "TeleBrunca (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/m3xu6Ms.png",
-    "url": "https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "TeleBrunca.cr@SD"
   },
   {
     "name": "Telecafe (Colombia) (1080p)",
