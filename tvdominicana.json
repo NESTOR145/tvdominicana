@@ -4025,13 +4025,6 @@
     "tvg-id": "PlutoTVTeen.de@ES"
   },
   {
-    "name": "REINO INFANTIL",
-    "logo": "https://i.postimg.cc/DyCXTctS/REINO-INFANTIL.jpg",
-    "url": "https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "rinfantil"
-  },
-  {
     "name": "Rugrats (United States)",
     "logo": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png",
     "url": "https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8",
@@ -4923,13 +4916,6 @@
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/72.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "Unicanal.py@SD"
-  },
-  {
-    "name": "UNION TV",
-    "logo": "https://i.postimg.cc/d0v8HF9r/UNION-TV.png",
-    "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8",
-    "group-title": "NOTICIAS",
-    "tvg-id": "uniontv"
   },
   {
     "name": "VIVE TV (1080p)",
@@ -5920,13 +5906,6 @@
     "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "FMPlusTV.cl@SD"
-  },
-  {
-    "name": "FRECUENCIA MUSICAL TV",
-    "logo": "https://i.postimg.cc/V6qhnkS1/FRECUENCIA-MUSICAL.png",
-    "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "fmtv"
   },
   {
     "name": "Galactica TV",
@@ -10402,13 +10381,6 @@
     "tvg-id": "Wapp.cl@SD"
   },
   {
-    "name": "WIMN-TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/5ntmgEg.png",
-    "url": "https://video2.getstreamhosting.com:1936/8040/8040/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "WIMNTV.pr@SD"
-  },
-  {
     "name": "WTV NICARAGUA",
     "logo": "https://i.postimg.cc/3JBNtmRJ/WTV-NICARAGUA.jpg",
     "url": "https://cloudvideo.servers10.com:8081/8130/index.m3u8",
@@ -12739,13 +12711,6 @@
     "url": "https://v2.tustreaming.cl/lcomarcatv/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "LaComarcaTV.cl@SD"
-  },
-  {
-    "name": "La Exitosa TV Riberalta (720p)",
-    "logo": "https://i.imgur.com/LnF0zWB.png",
-    "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "LaExitosaTVRiberalta.bo@SD"
   },
   {
     "name": "La Metro TV (1080p)",
