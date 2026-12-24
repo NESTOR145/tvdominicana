@@ -1814,14 +1814,6 @@
     "country": "DO"
   },
   {
-    "name": "Tour Spot TV (1280p) [Not 24/7]",
-    "logo": "https://imgur.com/khj869k.png",
-    "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "TourSpotTV.do@HD",
-    "country": "DO"
-  },
-  {
     "name": "Turismo HD (720p) [Not 24/7]",
     "logo": "https://gia.tv/streams/pptv/208343.jpg",
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
@@ -6012,13 +6004,6 @@
     "tvg-id": "IQChannel.cr@SD"
   },
   {
-    "name": "Karibena (720p)",
-    "logo": "https://i.imgur.com/cgHjg1e.png",
-    "url": "http://187.102.210.46/KARIBENA/index.m3u8",
-    "group-title": "MUSICA",
-    "tvg-id": "Karibena.pe@SD"
-  },
-  {
     "name": "Kpop Mix (720p)",
     "logo": "https://tvomix.com/Logos/Kpopmix.png",
     "url": "https://cloud.tvomix.com/KPOPMIX/index.m3u8",
@@ -9565,13 +9550,6 @@
     "tvg-id": "MasTalk.ve@SD"
   },
   {
-    "name": "Maxima TV",
-    "logo": "https://i.imgur.com/HMZRVL5.jpeg",
-    "url": "https://maximatv.net/hls/stream.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "MaximaTV.ve@SD"
-  },
-  {
     "name": "Maxivision TV (720p)",
     "logo": "https://i.imgur.com/UC8WrEN.jpg",
     "url": "https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8",
@@ -10312,13 +10290,6 @@
     "url": "https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "unitv"
-  },
-  {
-    "name": "UNIANDES TV (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/1rluyB7.png",
-    "url": "https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "UNIANDESTV.ec@SD"
   },
   {
     "name": "Unifranz (720p)",
@@ -15461,13 +15432,6 @@
     "url": "https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "VTVValledeAconcagua.cl@SD"
-  },
-  {
-    "name": "Waldivision Internacional",
-    "logo": "https://i.imgur.com/NB8pfpb.png",
-    "url": "https://media.streambrothers.com:19360/8308/8308.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "WaldivisionInternacional.hn@SD"
   },
   {
     "name": "WAPA-TV 4.1 (1080p) [Not 24/7]",
