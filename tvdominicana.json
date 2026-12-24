@@ -978,6 +978,13 @@
     "country": "DO"
   },
   {
+    "name": "LAGUNA TV",
+    "logo": "https://i.postimg.cc/W3n4kD4C/LAGUNA-TV.jpg",
+    "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
+    "group-title": "DOMINICANOS",
+    "tvg-id": "lagunatv.do@SD"
+  },
+  {
     "name": "LATINA TV INTERNACIONAL",
     "logo": "https://i.postimg.cc/QxySXQBT/LATINA-TV-INT.png",
     "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/playlist.m3u8",
@@ -2078,6 +2085,13 @@
     "tvg-id": "AMCLatinAmerica.us@Panregional"
   },
   {
+    "name": "AMC Living",
+    "logo": "https://i.ibb.co/VRP6BnZ/AMC-Living.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "AMCLiving.es@SD"
+  },
+  {
     "name": "AMC PLEX",
     "logo": "https://i.postimg.cc/T3pzCfMr/AMC-PLEX.jpg",
     "url": "https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8",
@@ -3071,6 +3085,13 @@
     "tvg-id": "SensaCineTVxPluto.de@ES"
   },
   {
+    "name": "Somos",
+    "logo": "https://i.imgur.com/xAyOKCB.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "Somos.es@SD"
+  },
+  {
     "name": "Somos Cine (RTVE)",
     "logo": "https://graph.facebook.com/rtveplay/picture?width=200&height=200",
     "url": "https://ztnr.rtve.es/ztnr/6909845.m3u8",
@@ -3288,6 +3309,13 @@
     "tvg-id": "urban"
   },
   {
+    "name": "VinTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "VinTV.es@SD"
+  },
+  {
     "name": "Warner Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
     "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
@@ -3341,6 +3369,13 @@
       "Referer": "https://xtrematv.com/?p=1456"
     },
     "tvg-id": "XtremaTerror.ar@SD"
+  },
+  {
+    "name": "XTRM (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/XTRM_Espa%C3%B1a.png/960px-XTRM_Espa%C3%B1a.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8",
+    "group-title": "PELICULAS Y SERIES",
+    "tvg-id": "XTRM.es@SD"
   },
   {
     "name": "ZEE ONE",
@@ -3418,6 +3453,13 @@
     "url": "http://168.196.127.137:6001/play/a06j/index.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "BabyFirst.us@Spanish"
+  },
+  {
+    "name": "BabyTV Spain (1080p)",
+    "logo": "https://i.imgur.com/4BDJ5FT.png",
+    "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8",
+    "group-title": "ANIME-INFANTIL",
+    "tvg-id": "BabyTV.uk@Spain"
   },
   {
     "name": "BEST CLASICOS",
@@ -5497,6 +5539,13 @@
     "tvg-id": "MasterTV.pe@SD"
   },
   {
+    "name": "MLB Network (1080p)",
+    "logo": "https://i.imgur.com/sA5V39D.png",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
+    "group-title": "DEPORTES",
+    "tvg-id": "MLBNetwork.us@SD"
+  },
+  {
     "name": "Monterrico TV",
     "logo": "https://i.imgur.com/SuVO9T7.png",
     "url": "https://h.jcp.live.opencaster.com/play_src/index.m3u8",
@@ -5956,7 +6005,7 @@
   {
     "name": "HTV (720p)",
     "logo": "https://i.imgur.com/NlKFNHS.png",
-    "url": "http://45.171.64.30:6060/play/a012/index.m3u8",
+    "url": "http://190.121.140.222:8081/HTV/index.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "HTV.us@SD"
   },
@@ -8421,6 +8470,13 @@
     "tvg-id": "alcancetv"
   },
   {
+    "name": "Alt Media TV",
+    "logo": "https://i.imgur.com/YkOgWMc.png",
+    "url": "https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "AltMediaTV.py@SD"
+  },
+  {
     "name": "AMERICA TV",
     "logo": "https://i.postimg.cc/rsQ6XvVZ/AMERICA-TV.png",
     "url": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
@@ -8814,9 +8870,9 @@
   {
     "name": "COSMOS TV",
     "logo": "https://i.postimg.cc/P53M37qL/COSMOS-TV.jpg",
-    "url": "https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8",
+    "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "cosmos"
+    "tvg-id": "CosmosTv.ar@SD"
   },
   {
     "name": "Crimen & Historia (720p)",
@@ -9056,6 +9112,13 @@
     "tvg-id": "Enelpuntodemira.us@Spain"
   },
   {
+    "name": "Energy (Spain) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Energy.svg/960px-Energy.svg.png",
+    "url": "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "Energy.es@SD"
+  },
+  {
     "name": "ENERGY TV FASHION",
     "logo": "https://i.postimg.cc/xTQLvzwN/ENERGY-TV-FASHION.jpg",
     "url": "https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/.m3u8",
@@ -9138,6 +9201,13 @@
     "url": "https://live.lancelot.tv/directo/fuerteventura.television/index.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "fuerteventura"
+  },
+  {
+    "name": "FX (Mexico) (1080p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
+    "group-title": "VARIEDADES",
+    "tvg-id": "FX.mx@SD"
   },
   {
     "name": "FX Latin America (1080p)",
@@ -10816,6 +10886,13 @@
     "url": "https://stream1.sersat.com/hls/argentinisima.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "ArgentinisimaSatelital.ar@SD"
+  },
+  {
+    "name": "Arirang TV (1080p)",
+    "logo": "https://i.imgur.com/Asu5pE9.png",
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "ArirangTV.kr@World"
   },
   {
     "name": "As Contenidos (720p)",
@@ -13486,6 +13563,13 @@
     "url": "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "RadioTelevisionMarbella.es@SD"
+  },
+  {
+    "name": "Radio TV Mega (720p)",
+    "logo": "https://i.imgur.com/pwRhOHB.png",
+    "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+    "group-title": "GENERAL",
+    "tvg-id": "RadioTVMega.bo@SD"
   },
   {
     "name": "Radio TV Neuquen (720p) [Not 24/7]",
