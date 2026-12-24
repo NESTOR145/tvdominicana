@@ -9496,9 +9496,9 @@
   {
     "name": "Love Nature (1080p)",
     "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-    "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+    "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
     "group-title": "VARIEDADES",
-    "tvg-id": "LoveNature.ca@HD"
+    "tvg-id": "LoveNature.ca@SD"
   },
   {
     "name": "LUNA VISION",
@@ -11164,9 +11164,9 @@
   {
     "name": "Canal 13 (Chile) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png",
-    "url": "http://168.196.127.137:6001/play/a064/index.m3u8",
+    "url": "http://15.204.246.24:8080/Canal13HD/index.m3u8",
     "group-title": "GENERAL",
-    "tvg-id": "Canal13.gt@SD"
+    "tvg-id": "Canal13.cl@SD"
   },
   {
     "name": "Canal 13 Chiquimula (1080p)",
