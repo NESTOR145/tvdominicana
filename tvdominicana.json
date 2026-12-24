@@ -5875,6 +5875,16 @@
     "group-title": "MUSICA"
   },
   {
+    "name": "E40 (1080p)",
+    "logo": "https://i.imgur.com/0RypDUY.png",
+    "url": "https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+    "group-title": "MUSICA",
+    "headers": {
+      "Referer": "https://www.estacion40.com.py/"
+    },
+    "tvg-id": "E40.py@SD"
+  },
+  {
     "name": "Ecua Stereo Radio TV (720p)",
     "logo": "https://i.imgur.com/tnFZY5O.png",
     "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
@@ -5941,6 +5951,13 @@
     "url": "https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8",
     "group-title": "MUSICA",
     "tvg-id": "GalacticaTV.pe@SD"
+  },
+  {
+    "name": "GAMTV.cr (720p)",
+    "logo": "https://i.ibb.co/xFCS7wM/GAMTVCR.png",
+    "url": "https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8",
+    "group-title": "MUSICA",
+    "tvg-id": "GAMTVcr.cr@SD"
   },
   {
     "name": "Genial TV (720p)",
