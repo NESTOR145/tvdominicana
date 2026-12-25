@@ -10582,13 +10582,6 @@
     "tvg-id": "7TV.es@Jerez"
   },
   {
-    "name": "7TV Malaga",
-    "logo": "https://i.imgur.com/rnzMR9R.png",
-    "url": "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "7TV.es@Malaga"
-  },
-  {
     "name": "7TV Sevilla",
     "logo": "https://i.imgur.com/rnzMR9R.png",
     "url": "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8",
