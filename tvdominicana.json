@@ -4892,7 +4892,7 @@
   {
     "name": "TSi",
     "logo": "https://i.imgur.com/GEyxDnf.png",
-    "url": "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8",
+    "url": "https://streaming.onnethn.com/TSI/index.m3u8",
     "group-title": "NOTICIAS",
     "tvg-id": "TSi.hn@SD"
   },
@@ -10389,7 +10389,7 @@
   {
     "name": "VENUS MEDIA PARAGUAY",
     "logo": "https://i.postimg.cc/9FRJTxmW/VENUS-MEDIA.jpg",
-    "url": "https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8",
+    "url": "https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "venusmedia"
   },
@@ -14818,7 +14818,7 @@
   {
     "name": "TV Chile (1080p)",
     "logo": "https://i.imgur.com/oYFto0V.png",
-    "url": "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8",
+    "url": "https://streaming.onnethn.com/TV_CHILE/index.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "TVChile.cl@SD"
   },
