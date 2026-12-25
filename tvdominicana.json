@@ -5970,16 +5970,6 @@
     "tvg-id": "GenialTV.cl@SD"
   },
   {
-    "name": "HEi Now (1080p)",
-    "logo": "https://i.imgur.com/oMHiGRN.png",
-    "url": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-    "group-title": "MUSICA",
-    "headers": {
-      "Referer": "https://www.heinow.com.py/"
-    },
-    "tvg-id": "HEiNow.py@SD"
-  },
-  {
     "name": "HTV (720p)",
     "logo": "https://i.imgur.com/NlKFNHS.png",
     "url": "http://190.121.140.222:8081/HTV/index.m3u8",
@@ -8553,13 +8543,6 @@
     "url": "https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8",
     "group-title": "VARIEDADES",
     "tvg-id": "BacanTeVeo.ec@SD"
-  },
-  {
-    "name": "Bolivia Punto TV (1080p)",
-    "logo": "https://i.imgur.com/8sQw9Aj.png",
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "BoliviaPuntoTV.bo@SD"
   },
   {
     "name": "Buena TV (1080p)",
@@ -12605,13 +12588,6 @@
     "url": "https://5fc584f3f19c9.streamlock.net/icrtvcolima/smil:icrtvcolima.smil/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "IcrtvColima.mx@SD"
-  },
-  {
-    "name": "Imas TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/a9hgTmM.png",
-    "url": "https://secure3.todostreaming.es/live/imastv-livestream.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "ImasTV.es@SD"
   },
   {
     "name": "Imperial Television (720p)",
