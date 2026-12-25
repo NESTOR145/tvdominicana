@@ -1,14 +1,5 @@
 [
   {
-    "name": "AME TV",
-    "logo": "https://i.postimg.cc/c6qG7njF/AME-TV.png",
-    "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "ametv.do@SD",
-    "country": "DO",
-    "language": "es"
-  },
-  {
     "name": "RTVD 4-R.D",
     "logo": "https://i.postimg.cc/5ts4YCj5/RTVD.jpg",
     "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
@@ -850,14 +841,6 @@
     "country": "DO"
   },
   {
-    "name": "HIGUEY DIGITAL",
-    "logo": "https://i.postimg.cc/3wRxjgBk/HIGUEY-DIGITAL.jpg",
-    "url": "https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8",
-    "group-title": "DOMINICANOS",
-    "tvg-id": "higueydigital.do@SD",
-    "country": "DO"
-  },
-  {
     "name": "Hilando Fino TV (1080p)",
     "logo": "https://i.imgur.com/E7ta6g8.png",
     "url": "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
@@ -982,7 +965,8 @@
     "logo": "https://i.postimg.cc/W3n4kD4C/LAGUNA-TV.jpg",
     "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
     "group-title": "DOMINICANOS",
-    "tvg-id": "lagunatv.do@SD"
+    "tvg-id": "lagunatv.do@SD",
+    "country": "DO"
   },
   {
     "name": "LATINA TV INTERNACIONAL",
@@ -3847,13 +3831,6 @@
     "url": "https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8",
     "group-title": "ANIME-INFANTIL",
     "tvg-id": "legokids"
-  },
-  {
-    "name": "Logos TV Kids (720p) [Not 24/7]",
-    "logo": "https://i.imgur.com/Kr3U3Ub.png",
-    "url": "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8",
-    "group-title": "ANIME-INFANTIL",
-    "tvg-id": "LogosTVKids.es@SD"
   },
   {
     "name": "MAX Anime (1080p)",
@@ -8627,13 +8604,6 @@
     "tvg-id": "canal21"
   },
   {
-    "name": "CANAL 24 ZACATECAS",
-    "logo": "https://i.postimg.cc/sgydKSZF/CANAL-24-ZACATECAS.png",
-    "url": "https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
-    "group-title": "VARIEDADES",
-    "tvg-id": "zacatecas"
-  },
-  {
     "name": "CANAL 25 AYACUCHO",
     "logo": "https://i.postimg.cc/7YW2s1T3/CANAL-25-AYACUCHO.jpg",
     "url": "https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8",
@@ -12281,13 +12251,6 @@
     "tvg-id": "DecimaTV.cl@SD"
   },
   {
-    "name": "Despierta TV (1080p) [Not 24/7]",
-    "logo": "https://i.imgur.com/hywjKNo.jpg",
-    "url": "https://video2.lhdserver.es/despiertatv/live.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "DespiertaTV.mx@SD"
-  },
-  {
     "name": "Diez TV Las Villas (1080p)",
     "logo": "https://i.imgur.com/QTA40lP.png",
     "url": "https://streaming.cloud.innovasur.es/mmj2/index.m3u8",
@@ -15613,13 +15576,6 @@
     "url": "https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8",
     "group-title": "GENERAL",
     "tvg-id": "XHTTGTDT.mx@SD"
-  },
-  {
-    "name": "XHZHZ-TDT (720p)",
-    "logo": "https://i.imgur.com/RxhABeK.png",
-    "url": "https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8",
-    "group-title": "GENERAL",
-    "tvg-id": "XHZHZTDT.mx@SD"
   },
   {
     "name": "Yurimaguas TV (720p)",
